@@ -239,7 +239,9 @@ export async function load() {
     }
   }
   state.all = [...roster, ...loadCustom().map(normalizeCustom)];
-  state.zobos = Array.isArray(zobos) ? zobos : [];
+  // The wiki lists a season's new bosses early; they wait in the preview until the season is live here.
+  const early = new Set((bossOrder?.preview?.zobos ?? []).map((z) => z.slug));
+  state.zobos = (Array.isArray(zobos) ? zobos : []).filter((z) => !early.has(z.slug));
   for (const z of state.zobos) {
     z.kind = 'zobo';
     z._search = [z.name, z.slug.replace(/-/g, ' '), z.type ?? '', z.boss ? 'boss' : '',

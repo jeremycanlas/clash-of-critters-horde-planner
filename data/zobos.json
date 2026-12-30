@@ -24,10 +24,10 @@
   "kind": "zobo",
   "type": null,
   "description": "A stronger Ordinary Zobo.",
-  "flavour": "Sure, a two-headed Zobo's scary stuff. But a solo Zobo? Pfft, barely tough!",
+  "flavour": "Does growing an extra head make Zobos more powerful? Probably not.",
   "skill": {
    "name": "Clobbering Club",
-   "text": "Swings it's club forcefully, dealing damage."
+   "text": "Swings it's club forcefully to deal damage."
   },
   "attackRange": "1/4",
   "moveSpeed": "1/4",
@@ -46,7 +46,7 @@
   "flavour": "\"Let's split up!\" - These were the last words he said to his buddies before he turned into a Zobo.",
   "skill": {
    "name": "Splitting Heads",
-   "text": "Throws punches, dealing damage. Upon being knocked down, it's head survives and attacks with it's teeth."
+   "text": "Throws punches that deal damage. Upon being knocked down, its head survives and attacks with its teeth."
   },
   "attackRange": "1/4",
   "moveSpeed": "2/4",
@@ -62,10 +62,10 @@
   "kind": "zobo",
   "type": "Grass",
   "description": "A Grass Zobo who attacks from a distance.",
-  "flavour": "\"A Zobo fused with plants to achieve photosynthesis. Now it sunbathes to live forever!\" - Dr. C's Log",
+  "flavour": "\"A Zobo trying to fuse with plants to achieve photosynthesis. If it succeeds, it could live forever by sunbathing!\" —Unnamed Log",
   "skill": {
    "name": "Veggie Volley",
-   "text": "Tosses veggie baskets, dealing damage."
+   "text": "Tosses veggie baskets that deal damage."
   },
   "attackRange": "3/4",
   "moveSpeed": "1/4",
@@ -84,7 +84,7 @@
   "flavour": "Unlike the other Zobos, this one is smart enough that it might get promoted to Manager Zobo.",
   "skill": {
    "name": "Getaway Strike",
-   "text": "Claws at enemies, dealing damage. After being attacked a certain number of times, leaps to another row."
+   "text": "Claws at enemies to deal damage. After being attacked a certain number of times, leaps to another row."
   },
   "attackRange": "1/4",
   "moveSpeed": "2/4",
@@ -103,7 +103,7 @@
   "flavour": "Brought a dusty old gun to a Tatari fight? Seriously? Ten shots won't even scratch Rockzilla.",
   "skill": {
    "name": "Scattershot",
-   "text": "Shoots forward, dealing AoE damage."
+   "text": "Shoots ahead to deal AoE damage."
   },
   "attackRange": "3/4",
   "moveSpeed": "1/4",
@@ -171,6 +171,24 @@
   "image": "data/images/zobo/thorn-zobo.png"
  },
  {
+  "name": "Bush Zobo",
+  "slug": "bush-zobo",
+  "kind": "zobo",
+  "type": "Grass",
+  "description": "",
+  "flavour": "Experienced trainers know better than to go poking around in the weeds, as the weeds might poke back! If you spot two clumps of foliage shuffling down the road, don't be curious. Just run!",
+  "skill": {
+   "name": "Can't See Me",
+   "text": "Swings a bush to deal damage. After moving a certain distance, hides and gains DMG Reduction before reappearing while Fragile. Enough Burn damage will cause it to appear early."
+  },
+  "attackRange": "1/4",
+  "moveSpeed": "2/4",
+  "boss": false,
+  "notes": null,
+  "sourceFile": null,
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Zobos"
+ },
+ {
   "name": "Manager Zobo",
   "slug": "manager-zobo",
   "kind": "zobo",
@@ -179,7 +197,7 @@
   "flavour": "Work your way up to this Zobo, and you'll have an endless brain buffet plus all the pinballs you want!",
   "skill": {
    "name": "Bloodbound Allies",
-   "text": "Hurls flower vases, dealing damage. Summons Clerk Zobos. Loses HP when it's summons are knocked down."
+   "text": "Hurls flower vases to deal damage. Summons Clerk Zobos. Loses HP when its summons are knocked down."
   },
   "attackRange": "4/4",
   "moveSpeed": "1/4",
@@ -198,7 +216,7 @@
   "flavour": "A traditionalist who won't spend two mana every turn summoning just a random totem. Relax.",
   "skill": {
    "name": "Ritual Dance",
-   "text": "Swings bone clubs, dealing damage. Summons Hanger-On Zobos and grants itself Hanger-On: Shield. The shield value decreases when the Hanger-On Zobos die."
+   "text": "Swings bone clubs to deal damage. Summons Hanger-On Zobos and gains Hanger-On: Shield. Loses shield value when the Hanger-On Zobos die."
   },
   "attackRange": "1/4",
   "moveSpeed": "1/4",
@@ -217,7 +235,7 @@
   "flavour": "Its lab coat looks eerily similar to one worn by a certain researcher, except its pocket is marked with a P, not an A",
   "skill": {
    "name": "Vine Tangle",
-   "text": "Shoots seeds, dealing damage. Tosses vines to inflict Garden- Entangled on enemies."
+   "text": "Shoots seeds that deal damage. Tosses vines to inflict Garden: Entangled on enemies."
   },
   "attackRange": "4/4",
   "moveSpeed": "1/4",
@@ -254,8 +272,8 @@
   "description": "",
   "flavour": "The right head prefers chomping enemies, and the left head insists on photosynthesis-only. The actual head in the middle just thinks they're both useless and distracting.",
   "skill": {
-   "name": null,
-   "text": "Growth Spurt: Shoots strange seeds that deal AoE damage. Both arms and the body can be attacked."
+   "name": "Growth Spurt",
+   "text": "Shoots strange seeds that deal AoE damage. Both arms and the body can be attacked."
   },
   "attackRange": "3/4",
   "moveSpeed": "1/4",
@@ -266,6 +284,25 @@
   "image": "data/images/zobo/botanical-zobo.png"
  },
  {
+  "name": "Tire Zobo",
+  "slug": "tire-zobo",
+  "kind": "zobo",
+  "type": "Grass",
+  "description": "",
+  "flavour": "Tire Zobo got stuck in a tire one day, and ever since the world has just been one endless roll. Seriously, Tire Zobo is too dizzy to even think properly anymore. But i guess brains are overrated when a tire's charging at you full speed.",
+  "skill": {
+   "name": "Life Rolls On",
+   "text": "Rolls forward with increasing speed when spawned, and can also roll left or right to deal damage. Gains Fragile when rolling. Roll speed will decrease after being hit multiple times."
+  },
+  "attackRange": "1/4",
+  "moveSpeed": "2/4",
+  "boss": true,
+  "notes": "Boss",
+  "sourceFile": null,
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Zobos",
+  "image": "data/images/zobo/tire-zobo.png"
+ },
+ {
   "name": "Fisherman Zobo",
   "slug": "fisherman-zobo",
   "kind": "zobo",
@@ -274,7 +311,7 @@
   "flavour": "There he goes again. Flaunting that fish he caught last year like it's still fresh! (FYI: It's not.)",
   "skill": {
    "name": "Fish Toss",
-   "text": "Throws fish, dealing damage."
+   "text": "Throws fish that deal damage."
   },
   "attackRange": "3/4",
   "moveSpeed": "1/4",
@@ -290,10 +327,10 @@
   "kind": "zobo",
   "type": "Water",
   "description": "A Water Zobo who takes less ranged damage.",
-  "flavour": "\"What sets Zobos apart from regular Tatari? They can use car doors as weapons.\" - Zobo Researcher Chuck",
+  "flavour": "\"What sets Zobos apart from regular creatures? They can use car doors as weapons.\" - Zobologist Chuck",
   "skill": {
    "name": "Door Smash",
-   "text": "Smashes with its car door, dealing damage. Takes less damage from ranged attacks."
+   "text": "Smashes a car door to deal damage. Takes less damage from ranged attacks."
   },
   "attackRange": "1/4",
   "moveSpeed": "2/4",
@@ -309,10 +346,10 @@
   "kind": "zobo",
   "type": "Water",
   "description": "A Water Zobo that shakes in place when encountering it's enemies.",
-  "flavour": "This Zobo just shivers in place. Never moves an inch! He's Nurse Zobo's favorite patient to patch up!",
+  "flavour": "This Zobo just shivers in place and never moves an inch. Nurse's Zobo's favorite patient to patch up!",
   "skill": {
    "name": "Fearful Infusion",
-   "text": "Swings an IV bag, dealing damage. Upon seeing an enemy, trembles with fear."
+   "text": "Swings an IV bag to deal damage. Upon seeing an enemy, trembles with fear."
   },
   "attackRange": "1/4",
   "moveSpeed": "1/4",
@@ -371,13 +408,46 @@
    "name": "Hydro Jet",
    "text": "Launches water bombs to deal damage. Sprays water continuously to deal damage while moving slowly, then stops after a certain duration."
   },
-  "attackRange": "3/1",
-  "moveSpeed": "1/1",
+  "attackRange": "3/4",
+  "moveSpeed": "1/4",
   "boss": false,
   "notes": null,
   "sourceFile": "Spritz Zobo.png",
   "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Zobos",
   "image": "data/images/zobo/spritz-zobo.png"
+ },
+ {
+  "name": "Curling Zobo",
+  "slug": "curling-zobo",
+  "kind": "zobo",
+  "type": "Water",
+  "description": "",
+  "flavour": "",
+  "skill": null,
+  "attackRange": "3/4",
+  "moveSpeed": "1/4",
+  "boss": false,
+  "notes": null,
+  "sourceFile": null,
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Zobos"
+ },
+ {
+  "name": "Genie Zobo",
+  "slug": "genie-zobo",
+  "kind": "zobo",
+  "type": "Water",
+  "description": "",
+  "flavour": "",
+  "skill": {
+   "name": "More Wishes!",
+   "text": "Claws ahead to deal damage. When Frail, splits into 2 clones in neighbouring columns."
+  },
+  "attackRange": "1/4",
+  "moveSpeed": "3/4",
+  "boss": false,
+  "notes": null,
+  "sourceFile": null,
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Zobos"
  },
  {
   "name": "Yeti Zobo",
@@ -388,7 +458,7 @@
   "flavour": "Left fist hits hard, right fist hits harder. Yeti Zobo is ready for yet another fight!",
   "skill": {
    "name": "Ice Fury",
-   "text": "Attacks alternate between light and heavy punches. Heavy punches inflict AoE damage and Freeze. When entering the battlefield, summons a blizzard that deals wide-range AoE damage."
+   "text": "Attacks alternate between light and heavy punches. Heavy punches deal AoE damage and inflict Freeze. Upon entering the battlefield, summons a blizzard that deals AoE damage."
   },
   "attackRange": "1/4",
   "moveSpeed": "1/4",
@@ -407,7 +477,7 @@
   "flavour": "Maybe this Zobo was possessed by a Kraken-like creature? Otherwise, how did an octopus turn from \"dinner\" into \"killer\"?",
   "skill": {
    "name": "Barrel Army",
-   "text": "Rolls barrels, dealing AoE damage. Summons multiple barrels to deal AoE damage."
+   "text": "Rolls and summons multiple barrels that deal AoE damage."
   },
   "attackRange": "4/4",
   "moveSpeed": "1/4",
@@ -423,10 +493,10 @@
   "kind": "zobo",
   "type": "Water",
   "description": "A water Zobo that jumps between routes to keep you on your toes.",
-  "flavour": "Looney's \"zombies hate water\" theory just got fish-slapped by this Zobo. Now pool parties are ruined forever.",
+  "flavour": "Looney's \"zombies hate water\" theory just got fish-slapped by this Zobo. No more pool parties.",
   "skill": {
    "name": "Slippery Fish",
-   "text": "Launches an orb of water, dealing damage. Teleports to other rows."
+   "text": "Launches a water orb that deals AoE damage. Teleports to other rows."
   },
   "attackRange": "3/4",
   "moveSpeed": "1/4",
@@ -449,8 +519,8 @@
   },
   "attackRange": "4/4",
   "moveSpeed": "1/4",
-  "boss": false,
-  "notes": null,
+  "boss": true,
+  "notes": "Boss",
   "sourceFile": "Hydro Zobo.png",
   "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Zobos",
   "image": "data/images/zobo/hydro-zobo.png"
@@ -468,11 +538,30 @@
   },
   "attackRange": "3/4",
   "moveSpeed": "1/4",
-  "boss": false,
-  "notes": null,
+  "boss": true,
+  "notes": "Boss",
   "sourceFile": "Harpoon Zobo.png",
   "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Zobos",
   "image": "data/images/zobo/harpoon-zobo.png"
+ },
+ {
+  "name": "Brainfreeze Zobo",
+  "slug": "brainfreeze-zobo",
+  "kind": "zobo",
+  "type": "Water",
+  "description": "",
+  "flavour": "Brainfreeze Zobo can withstand even absolute zero temperatures, as long as alchohol's involved. To maintain the illusion that it's absolutely not freezing to death, however, it has to down half a bottle after waking up every day.",
+  "skill": {
+   "name": "Serve Over Ice",
+   "text": "Swings bottles to deal damage and lays down 3 ice-paved paths in front. Zobos on the ice paths continuously gain Haste, but retreat a greater distance when inflicted with Knockback."
+  },
+  "attackRange": "1/4",
+  "moveSpeed": "2/4",
+  "boss": true,
+  "notes": "Boss",
+  "sourceFile": null,
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Zobos",
+  "image": "data/images/zobo/brainfreeze-zobo.png"
  },
  {
   "name": "Rocker Zobo",
@@ -483,7 +572,7 @@
   "flavour": "Those \"headphones\"? Yeah... they're actually zappy motivators. Who knew zombies could run this fast?",
   "skill": {
    "name": "Mad Dash",
-   "text": "Throws punches, dealing damage. At low HP, movement speed is increased."
+   "text": "Throws punches that deal damage. At low HP, movement speed is increased."
   },
   "attackRange": "1/4",
   "moveSpeed": "3/4",
@@ -499,10 +588,10 @@
   "kind": "zobo",
   "type": "Lightning",
   "description": "A Lightning Zobo that jumps frequently and jumps over Critters after attacking.",
-  "flavour": "Heads up! This Zobo is playing brain hockey, and your skull's the puck!",
+  "flavour": "This Zobo always picks the easier path, yet somehow might reach the finish line first. C'mon, buddy.",
   "skill": {
    "name": "Ice Waltz",
-   "text": "Swipes its hockey stick, dealing damage. Periodically leaps to another row."
+   "text": "Swipes its hockey stick to deal damage. Periodically leaps to another row."
   },
   "attackRange": "1/4",
   "moveSpeed": "3/4",
@@ -521,7 +610,7 @@
   "flavour": "When a Zobo starts to regain their sanity, this one gives 'em a lil' jab to keep 'em nice and brain-dead!",
   "skill": {
    "name": "Stunning Syringe",
-   "text": "Throws syringes, dealing damage and inflicting Paralysis."
+   "text": "Throws syringes that deal damage and inflict Paralysis."
   },
   "attackRange": "4/4",
   "moveSpeed": "1/4",
@@ -540,7 +629,7 @@
   "flavour": "It's real job is stealing e-bikes. Before flipping them for cash, it removes the batteries to use as weapons.",
   "skill": {
    "name": "Low Power",
-   "text": "Fires small lightning bolts, dealing damage. When at low health, swings a power plug, dealing damage."
+   "text": "Fires small lightning bolts that deal damage. When at low HP, swings a power plug instead."
   },
   "attackRange": "3/4",
   "moveSpeed": "1/4",
@@ -596,8 +685,8 @@
   "description": "",
   "flavour": "Picks up gold balls dutifully but secretly steals all the fancy shiny ones from the boss. They sell at a decent enough price for extra snacks.",
   "skill": {
-   "name": null,
-   "text": "Flyer: Throws golf balls back and forth in turn to either deal damage or teleport to the ball's location."
+   "name": "Flyer",
+   "text": "Throws golf balls back and forth in turn to either deal damage or teleport to the ball's location."
   },
   "attackRange": "4/4",
   "moveSpeed": "3/4",
@@ -606,6 +695,24 @@
   "sourceFile": "Retriever Zobo.png",
   "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Zobos",
   "image": "data/images/zobo/retriever-zobo.png"
+ },
+ {
+  "name": "Sign Zobo",
+  "slug": "sign-zobo",
+  "kind": "zobo",
+  "type": "Lightning",
+  "description": "",
+  "flavour": "",
+  "skill": {
+   "name": "High Voltage",
+   "text": "Swings a road sign to deal damage. Sometimes releases an AoE shockwave that also damages itself."
+  },
+  "attackRange": "2/4",
+  "moveSpeed": "2/4",
+  "boss": false,
+  "notes": null,
+  "sourceFile": null,
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Zobos"
  },
  {
   "name": "Clown Zobo",
@@ -632,10 +739,10 @@
   "kind": "zobo",
   "type": "Lightning",
   "description": "A Lightning Zobo that summons a mob of crazed fans.",
-  "flavour": "This about this. Rocker Zobos just have to dance. Pop Star Zobos have to preform.",
+  "flavour": "Think about this. Rocker Zobos just have to dance. Pop Star Zobos have to preform.",
   "skill": {
    "name": "Superstar",
-   "text": "Swings it's microphone, dealing damage. Summons Rocker Zobos."
+   "text": "Swings its microphone to deal damage. Summons Rocker Zobos."
   },
   "attackRange": "2/4",
   "moveSpeed": "1/4",
@@ -654,7 +761,7 @@
   "flavour": "This Zobo will give troublemakers, unruly Tatari, and even you a jolt-tastic wake-up call!",
   "skill": {
    "name": "Quick Charge",
-   "text": "Swipes with a defibrillator, dealing damage. Unleashes multiple electric shocks over and increasing distance, dealing AoE damage."
+   "text": "Swipes with a defibrillator to deal damage. Unleashes multiple electric shocks over an increasing distance, dealing AoE damage."
   },
   "attackRange": "1/4",
   "moveSpeed": "1/4",
@@ -691,8 +798,8 @@
   "description": "",
   "flavour": "This jacked Zobo just won a gold championship. Loves giving brain electrotherapy with a shirt-circuiting golf club and claims its the best way to clear up the negative thoughts.",
   "skill": {
-   "name": null,
-   "text": "Hook and Slice: Swings a golf club to deal damage. Sometimes launches a specialized piercing ball that deals damage in it's path and ricochets across edges of the map."
+   "name": "Hook and Slice",
+   "text": "Swings a golf club to deal damage. Sometimes launches a specialized piercing ball that deals damage in it's path and ricochets across edges of the map."
   },
   "attackRange": "4/4",
   "moveSpeed": "1/4",
@@ -703,6 +810,25 @@
   "image": "data/images/zobo/golf-zobo.png"
  },
  {
+  "name": "Driver Zobo",
+  "slug": "driver-zobo",
+  "kind": "zobo",
+  "type": "Lightning",
+  "description": "",
+  "flavour": "Never try to cut off Driver Zobo. Whatever that thing's driving has no brake system, and you'll just become a single-use speed bump.",
+  "skill": {
+   "name": "No Escape",
+   "text": "Summons small vehicles that charge forward and deal damage to enemies in their path. Vehicles will attack from different directions onto locked on targets, and can be blocked by shields."
+  },
+  "attackRange": "4/4",
+  "moveSpeed": "1/4",
+  "boss": true,
+  "notes": "Boss",
+  "sourceFile": null,
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Zobos",
+  "image": "data/images/zobo/driver-zobo.png"
+ },
+ {
   "name": "Cowboy Zobo",
   "slug": "cowboy-zobo",
   "kind": "zobo",
@@ -711,7 +837,7 @@
   "flavour": "Even Zobos can't escape their past. This one's still repping the Vanderlinde Logo!",
   "skill": {
    "name": "Busy Stones",
-   "text": "Throws stones, dealing damage."
+   "text": "Throws stones that deal damage."
   },
   "attackRange": "3/4",
   "moveSpeed": "1/4",
@@ -730,7 +856,7 @@
   "flavour": "Miner mischief! Digging way off the beaten path.",
   "skill": {
    "name": "Shovel Smash",
-   "text": "Attacks with a shovel, dealing damage. Upon first meeting an enemy, moves behind it."
+   "text": "Attacks with a shovel to deal damage. Upon first meeting an enemy, moves behind it."
   },
   "attackRange": "1/4",
   "moveSpeed": "2/4",
@@ -746,10 +872,10 @@
   "kind": "zobo",
   "type": "Rock",
   "description": "A Rock Zobo that digs a large ditch in front of itself upon spawning.",
-  "flavour": "\"This Zobo can drive mine carts. Will they be driving monster trucks next?!\" - Dr. C's Log",
+  "flavour": "\"This Zobo can drive mine carts. Will they be driving monster trucks next?!\" —Unnamed Log",
   "skill": {
    "name": "Tunnel Run",
-   "text": "Attacks with a pickaxe, dealing damage. After appearing, uses tunnels to quickly move a certain distance."
+   "text": "Attacks with a pickaxe to deal damage. After appearing, uses tunnels to quickly move a certain distance."
   },
   "attackRange": "1/4",
   "moveSpeed": "1/4",
@@ -768,7 +894,7 @@
   "flavour": "Where does it even pull that many bricks from? The sled it's riding sure isn't a pocket dimension.",
   "skill": {
    "name": "Paved Path",
-   "text": "Tosses bricks, dealing damage. Movement is replaced by a forward slide."
+   "text": "Tosses bricks that deal damage. Moves by sliding forward."
   },
   "attackRange": "4/4",
   "moveSpeed": "1/4",
@@ -784,7 +910,7 @@
   "kind": "zobo",
   "type": "Rock",
   "description": "A ranged Rock Zobo that speeds up its allies.",
-  "flavour": "\"It's been observed through Trekker Zobo that calorie-dense foods allow Zobos to sprint a short distance.\" --Unnamed Log",
+  "flavour": "\"It's been observed through Trekker Zobo that calorie-dense foods allow Zobos to sprint a short distance.\" —Unnamed Log",
   "skill": {
    "name": "Chocolate Mountain",
    "text": "Throws a trekking pole to deal damage. Tosses chocolate to allies, granting them Haste."
@@ -836,6 +962,24 @@
   "image": "data/images/zobo/laborer-zobo.png"
  },
  {
+  "name": "Welder Zobo",
+  "slug": "welder-zobo",
+  "kind": "zobo",
+  "type": "Rock",
+  "description": "",
+  "flavour": "",
+  "skill": {
+   "name": "Sludge Spray",
+   "text": "Sprays sludge that deals damage and inflicts Weak. After taking several hits, the mask will shatter and Welder Zobo also gains Weak when attacking."
+  },
+  "attackRange": "3/4",
+  "moveSpeed": "1/4",
+  "boss": false,
+  "notes": null,
+  "sourceFile": null,
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Zobos"
+ },
+ {
   "name": "Sandworm Zobo",
   "slug": "sandworm-zobo",
   "kind": "zobo",
@@ -844,7 +988,7 @@
   "flavour": "Everyone thought Zobos would always be humanoid. Until this one slithered in. Ah, natural wonders.",
   "skill": {
    "name": "Sand Control",
-   "text": "Spits mud bullets, dealing damage. Uses quicksand to reposition enemies."
+   "text": "Spits mud bullets that deal damage. Uses quicksand to reposition enemies."
   },
   "attackRange": "4/4",
   "moveSpeed": "1/4",
@@ -860,10 +1004,10 @@
   "kind": "zobo",
   "type": "Rock",
   "description": "A powerful Rock Zobo who can target multiple zones.",
-  "flavour": "It could once hook a Tatari with its axe over for a beatdown. Devs removed the skill... for the bigger picture.",
+  "flavour": "Climber Zobo once had a somewhat graphic animation of hooking over a Tatari with its axe for a beatdown. For various reasons, the idea ended up scrapped.",
   "skill": {
    "name": "Tremor",
-   "text": "Swings a pickaxe, dealing damage and causing the ground to shake, periodically dealing AoE damage."
+   "text": "Swings a pickaxe to deal damage. Can trigger ground tremors that periodically deal AoE damage."
   },
   "attackRange": "1/4",
   "moveSpeed": "1/4",
@@ -879,10 +1023,10 @@
   "kind": "zobo",
   "type": "Rock",
   "description": "A Rock Zobo that smashes through everything in its way.",
-  "flavour": "Count yourself lucky that he's only coming at you with a tire. It could've been a whole truck!",
+  "flavour": "It planned to take a whole truck, but that was... a bit heavy. So it settled for using the tire instead.",
   "skill": {
    "name": "Tire Swing",
-   "text": "Swings a heavy tire, dealing AoE damage. Unleashes a three-hit combo to smash enemies."
+   "text": "Swings a heavy tire that deals AoE damage. Unleashes a three-hit combo to smash enemies."
   },
   "attackRange": "1/4",
   "moveSpeed": "1/4",
@@ -898,7 +1042,7 @@
   "kind": "zobo",
   "type": "Rock",
   "description": "A powerful Rock Zobo whose attacks become more devastating over time.",
-  "flavour": "\"Doesn't it get tired from shooting beams all day?\" \"That's how it was designed. No stopping until you die!\" --Dev Chat",
+  "flavour": "\"Doesn't it get tired from shooting beams all day?\" \"That's how it was designed. No stopping until you die!\" —Dev Chat",
   "skill": {
    "name": "Death Curse",
    "text": "Summons multiple attackable coffins and appears from the last one destroyed. Applies a death curse which repeatedly inflicts Fragile that stacks."
@@ -931,15 +1075,34 @@
   "image": "data/images/zobo/totem-zobo.png"
  },
  {
+  "name": "Baron Zobo",
+  "slug": "baron-zobo",
+  "kind": "zobo",
+  "type": "Rock",
+  "description": "",
+  "flavour": "",
+  "skill": {
+   "name": "Hostile Takeover",
+   "text": "Scatters treasure and sometimes throws gemstones to deal damage. When treasure is retrieved, recovers a small amount of HP, gains Treasure: ATK Boost, and increases the pierce limit of gemstones."
+  },
+  "attackRange": "4/4",
+  "moveSpeed": "1/4",
+  "boss": true,
+  "notes": "Boss",
+  "sourceFile": null,
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Zobos",
+  "image": "data/images/zobo/baron-zobo.png"
+ },
+ {
   "name": "Firehead Zobo",
   "slug": "firehead-zobo",
   "kind": "zobo",
   "type": "Fire",
   "description": "A Fire Zobo that runs fast but slows down when weakened.",
-  "flavour": "This Zobos's life goals: (1) Hoard pinballs (2) Buy a bike (3) Legally change name to \"Johnny Blazer.\"",
+  "flavour": "This Zobos's life goals: (1) Hoard pinballs (2) Buy a bike (3) Legally change name to \"Johnny Blazer\"",
   "skill": {
    "name": "Draining Blow",
-   "text": "Swings forcefully, dealing damage. At low HP, Movement Speed is reduced."
+   "text": "Swings forcefully to deal damage. At low HP, movement speed is reduced."
   },
   "attackRange": "1/4",
   "moveSpeed": "3/4",
@@ -955,10 +1118,10 @@
   "kind": "zobo",
   "type": "Fire",
   "description": "A Fire Zobo that explodes when destroyed.",
-  "flavour": "\"ART IS A BLAZING BOOM!\"",
+  "flavour": "\"ART IS AN EXPLOSION!\"",
   "skill": {
    "name": "Spark Tome",
-   "text": "Slashes with a matchstick, dealing damage. Detonates upon being knocked down, dealing limited AoE damage."
+   "text": "Slashes with a matchstick to deal damage. Detonates upon being knocked down, dealing small AoE damage."
   },
   "attackRange": "1/4",
   "moveSpeed": "2/4",
@@ -974,10 +1137,10 @@
   "kind": "zobo",
   "type": "Fire",
   "description": "A Fire Zobo that attacks from a distance.",
-  "flavour": "\"Oh honey, turning into a Zobo doesn't mean that rent's free. HEY! WHO THREW A DANG FIRE EXTINGUISHER?!\"",
+  "flavour": "\"Oh honey, turning into a Zobo doesn't mean that rent's free. HEY! Who threw the fire extinguisher?!\"",
   "skill": {
    "name": "Fire Control",
-   "text": "Tosses fire extinguishers, dealing damage."
+   "text": "Tosses fire extinguishers that deal damage."
   },
   "attackRange": "3/4",
   "moveSpeed": "1/4",
@@ -996,7 +1159,7 @@
   "flavour": "Throwing rocks still hurts? Well... Nurse Zobos use syringes, so this makes sense.",
   "skill": {
    "name": "Hot Stones",
-   "text": "Tosses hot stones, dealing damage. After a certain number of attacks, tosses flaming stones, inflicting damage and Burning."
+   "text": "Tosses hot stones that deal damage. After a certain number of attacks, tosses flaming stones that deal damage and inflict Burn."
   },
   "attackRange": "3/4",
   "moveSpeed": "1/4",
@@ -1034,7 +1197,7 @@
   "flavour": "The world outside is too chaotic, and the Zobo Horde is just overwhelming. Only inside a barrel does Barrel Zobo find peace.",
   "skill": {
    "name": "Barrel Barrier",
-   "text": "Attacks with its fists to deal damage. When HP is low, hides inside a barrel for a while and gains DEF Boost."
+   "text": "Attacks with fists to deal damage. When Frail, hides inside a barrel for a while and gains DEF Boost."
   },
   "attackRange": "1/4",
   "moveSpeed": "2/4",
@@ -1064,15 +1227,30 @@
   "image": "data/images/zobo/waitress-zobo.png"
  },
  {
+  "name": "Biker Zobo",
+  "slug": "biker-zobo",
+  "kind": "zobo",
+  "type": "Fire",
+  "description": "",
+  "flavour": "",
+  "skill": null,
+  "attackRange": "1/4",
+  "moveSpeed": "3/4",
+  "boss": false,
+  "notes": null,
+  "sourceFile": null,
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Zobos"
+ },
+ {
   "name": "Volcano Zobo",
   "slug": "volcano-zobo",
   "kind": "zobo",
   "type": "Fire",
   "description": "A powerful Fire Zobo who explodes multiple times and revives.",
-  "flavour": "\"ART IS...\" Wait, that line's been taken, and it's a big, active VOLCANO, you know. \"ART IS AN EXPLOSION!\"",
+  "flavour": "\"ART IS...\" Wait, that line's been taken. \"ART IS A VOLCANO!\"",
   "skill": {
    "name": "Magma Slam",
-   "text": "Swings stone fists, dealing AoE damage. Upon being destroyed the first few times, explodes to deal AoE damage, then resurrects."
+   "text": "Swings stone fists to deal damage. Upon being destroyed the first few times, explodes to deal AoE damage, then resurrects."
   },
   "attackRange": "1/4",
   "moveSpeed": "1/4",
@@ -1091,7 +1269,7 @@
   "flavour": "The limits and constraints imposed by ordinary feeble bodies are simply unacceptable. Glorious Evolution!",
   "skill": {
    "name": "Flame Toss",
-   "text": "Launches fireballs, dealing damage. Pulls allies, then launches them."
+   "text": "Launches fireballsthat deal damage. Pulls allies in, then launches them."
   },
   "attackRange": "4/4",
   "moveSpeed": "1/4",
@@ -1110,7 +1288,7 @@
   "flavour": "Zobologist Billy Babbo discovered that Zobos are much bolder after a drink because of their DNA.",
   "skill": {
    "name": "Brothers All",
-   "text": "Hurls wine bottles, dealing damage. Inspires all Zobos, granting Haste and DMG Boost."
+   "text": "Hurls wine bottles that deal damage. Inspires all Zobos, granting Haste and DMG Boost."
   },
   "attackRange": "4/4",
   "moveSpeed": "1/4",
@@ -1147,8 +1325,8 @@
   "description": "",
   "flavour": "\"Leaving a negative review. The volcanic smoke-free grill sounds cool but the owner is incredibly rude. I asked to speed up my order and got chased around by gigantic skewers. Do they even have hygiene standards?\" -Apocalypse Foodie Blog",
   "skill": {
-   "name": null,
-   "text": "Bon Appétit: Wields skewers to deal small AoE damage. Sprinkles salt to season skewers for greater range and additional Burn."
+   "name": "Bon Appétit",
+   "text": "Wields skewers to deal small AoE damage. Sprinkles salt to season skewers for greater range and additional Burn."
   },
   "attackRange": "3/4",
   "moveSpeed": "1/4",
@@ -1157,5 +1335,24 @@
   "sourceFile": "Chef Zobo.png",
   "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Zobos",
   "image": "data/images/zobo/chef-zobo.png"
+ },
+ {
+  "name": "Hammer Zobo",
+  "slug": "hammer-zobo",
+  "kind": "zobo",
+  "type": "Fire",
+  "description": "",
+  "flavour": "",
+  "skill": {
+   "name": "Bludgeon",
+   "text": "Wields a hammer to deal damage. Deals AoE damage when the hammer is charged. If multiple enemies are within range, damage will reverberate backwards."
+  },
+  "attackRange": "2/4",
+  "moveSpeed": "1/4",
+  "boss": true,
+  "notes": "Boss",
+  "sourceFile": null,
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Zobos",
+  "image": "data/images/zobo/hammer-zobo.png"
  }
 ]

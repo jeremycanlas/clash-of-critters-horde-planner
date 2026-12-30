@@ -43,5 +43,34 @@
       "name": "Possum Hospitality",
       "text": "Slacks off periodically to switch locations with 1 ally, granting them Your Turn: DMG Boost."
     }
+  },
+  "_season4": "Read off the game's Horde panels on 2026-11-12; the screenshots are in docs/patch-screens/season-4.",
+  "Bonobean": {
+    "level3": {
+      "name": "Poison Play",
+      "text": "Attacks have a chance to launch an extra moldy banana to deal single-target damage and inflict Poison."
+    },
+    "level5": {
+      "name": "Showstopper",
+      "text": "Periodically summons bananas nearby, which can merge into oranges; oranges can then merge into watermelons. Fruits continuously deal AoE damage and inflict Slicer: DEF Down. Each merge increases the amount and range of damage dealt."
+    },
+    "level7": {
+      "name": "Banana Bash",
+      "text": "Periodically summons Big Bananas ahead. Enemies that attack Big Bananas are inflicted with Weak and Knockback, which forces them into other columns."
+    }
+  },
+  "Wattail": {
+    "level3": {
+      "name": "Rapid Charge",
+      "text": "Periodically heals diagonal surrounding allies multiple times while stacking Rapid Charge: DMG Boost. After, additionally inflicts Rapid Charge: Fragile on them."
+    },
+    "level5": {
+      "name": "Safety First",
+      "text": "Periodically builds a fence that can help absorb a portion of high single-hit damage for allies behind it."
+    },
+    "level7": {
+      "name": "Incandescent",
+      "text": "Periodically builds transmission towers from back to front that shock approaching enemies in turn. Provides allies near towers Gridwork: ATK & DEF Boost."
+    }
   }
 }

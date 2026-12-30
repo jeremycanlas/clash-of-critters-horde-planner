@@ -1861,6 +1861,7 @@
   "rangeImage": null,
   "skillTypes": [
    "Chain",
+   "Heal",
    "Weaken"
   ],
   "image": "data/images/tatari/sealord.png",
@@ -2280,7 +2281,7 @@
   "battleRow": "front",
   "previousRole": "Same",
   "etymology": "portmanteau of \"turtle\" + \"tuff\"",
-  "skill": "Shield Spin: Launches a piercing spinning shell and grants a Shell Shield.",
+  "skill": "Shield Spin: Launches a piercing spinning shell and gains a Shell Shield.",
   "description": "Rarely speaks up and has a habit of fading into the background. But you can always count on Turtuff to step up when help is needed.",
   "hordeSkills": {
    "level3": {
@@ -2828,10 +2829,12 @@
    }
   },
   "rangeImage": "data/images/range/firefox.jpg",
-  "skillTypes": [],
+  "skillTypes": [
+   "Split"
+  ],
   "image": "data/images/tatari/firefox.png",
   "glitterImage": "data/images/glitter/firefox.png",
-  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Firefox"
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Flametail"
  },
  {
   "name": "Flarevix",
@@ -3492,7 +3495,7 @@
     "text": "Summons a row of attackable ice sculptures that explode to deal AoE damage when they disappear."
    }
   },
-  "rangeImage": null,
+  "rangeImage": "data/images/range/waddledo.jpg",
   "skillTypes": [
    "AoE",
    "Shield"
@@ -4463,6 +4466,7 @@
   },
   "rangeImage": "data/images/range/dreadclaw.jpg",
   "skillTypes": [
+   "ATK Boost",
    "AoE",
    "Shredded"
   ],
@@ -4507,7 +4511,9 @@
   },
   "rangeImage": null,
   "skillTypes": [
+   "ATK Boost",
    "AoE",
+   "Heal",
    "Shredded"
   ],
   "image": "data/images/tatari/cribking.png",
@@ -4678,6 +4684,7 @@
   },
   "rangeImage": null,
   "skillTypes": [
+   "ATK Boost",
    "Burn"
   ],
   "image": "data/images/tatari/pyroviathan.png",
@@ -5571,6 +5578,7 @@
   "rangeImage": null,
   "skillTypes": [
    "AoE",
+   "Heal",
    "Invisible"
   ],
   "image": "data/images/tatari/hychroma.png",
@@ -5704,6 +5712,7 @@
   },
   "rangeImage": "data/images/range/hothog.jpg",
   "skillTypes": [
+   "ATK Boost",
    "AoE",
    "Heal",
    "Shield"
@@ -5749,6 +5758,7 @@
   },
   "rangeImage": null,
   "skillTypes": [
+   "ATK Boost",
    "AoE",
    "Heal",
    "Shield"
@@ -6269,9 +6279,9 @@
   ],
   "battleRow": null,
   "previousRole": "None",
-  "etymology": null,
+  "etymology": "portmanteau of \"cactus\" + \"bodhi\" (meaning \"enlightenment\")",
   "skill": "Prick Blitz: Launches spines to apply stacks of Sting. Sting stacks implode when affected enemies are killed, dealing AoE damage and transferring some stacks to other nearby enemies. Cactobodhi carries Aura: Grass whenever on the field.",
-  "description": "",
+  "description": "Having attained enlightenment, Cactobodhi is now without thorns and simply passes the flower season peacefully with eyes closed. While those who are foolish enough still approach to get skewered, know that it's done with great compassion.",
   "hordeSkills": {
    "level3": {
     "name": "Prickly Pace",
@@ -6287,10 +6297,14 @@
    }
   },
   "rangeImage": null,
-  "skillTypes": [],
+  "skillTypes": [
+   "AoE",
+   "HP Boost",
+   "Sting"
+  ],
   "image": "data/images/tatari/cactobodhi.png",
   "glitterImage": "data/images/glitter/cactobodhi.png",
-  "wikiUrl": null
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Cactobodhi"
  },
  {
   "name": "Lullelly",
@@ -6328,10 +6342,13 @@
    }
   },
   "rangeImage": "data/images/range/lullelly.jpg",
-  "skillTypes": [],
+  "skillTypes": [
+   "AoE",
+   "Heal"
+  ],
   "image": "data/images/tatari/lullelly.png",
   "glitterImage": "data/images/glitter/lullelly.png",
-  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Lullelly"
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Lullely"
  },
  {
   "name": "Yawnelly",
@@ -6396,7 +6413,7 @@
   "battleRow": null,
   "previousRole": "Same",
   "etymology": null,
-  "skill": "Guzzle Globe: Launches a large water sphere, dealing AoE DMG. Drains HP from nearby healthy allies in a large area to boost DMG and heal low-HP allies in a large area. May unleash a powerful attack after healing.",
+  "skill": "Guzzle Globe: Launches a water orb to deal AoE damage. Within a large area, drains HP from healthy allies to boost orb damage and heal allies with low HP. Occasionally launches a powerful attack.",
   "description": "In fairy tales of the bygone era, a princess always waits for the prince to come to the rescue. But in Souverelle's dream world, a princess has all the power needed to hold back an army. Help is welcome, but hardly necessary.",
   "hordeSkills": {
    "level3": {
@@ -6415,7 +6432,6 @@
   "rangeImage": "data/images/range/souverelle.jpg",
   "skillTypes": [
    "AoE",
-   "Buff",
    "Heal"
   ],
   "image": "data/images/tatari/souverelle.png",
@@ -6441,8 +6457,8 @@
   "battleRow": null,
   "previousRole": "Same",
   "etymology": null,
-  "skill": "Draining Blast: Launches a water orb to deal AoE DMG. Within a large area, drains HP from nearby healthy allies to boost orb damage and heal allies with low HP. Somnrayna carried Aura: Water whenever on the field.",
-  "description": "Now has the control of the subconscious deep. If you found yourself transforming into a clump of seaweed last night, fear not- Somnrayna just wanted a bit more greenery!",
+  "skill": "Draining Blast: Launches a water orb to deal AoE damage. Within a large area, drains HP from nearby healthy allies to boost orb damage and heal allies with low HP. Somnrayna carries Aura: Water whenever on the field.",
+  "description": "Now has the control of the subconscious deep. If you found yourself transformed into a clump of seaweed last night, fear not- Somnrayna just wanted a bit more greenery!",
   "hordeSkills": {
    "level3": {
     "name": "Splash Shot",
@@ -6460,7 +6476,6 @@
   "rangeImage": null,
   "skillTypes": [
    "AoE",
-   "Buff",
    "Heal"
   ],
   "image": "data/images/tatari/somnrayna.png",
@@ -6637,6 +6652,7 @@
   },
   "rangeImage": null,
   "skillTypes": [
+   "ATK Boost",
    "AoE",
    "Burn",
    "Heal"
@@ -7328,7 +7344,7 @@
   "battleRow": null,
   "previousRole": "None",
   "etymology": null,
-  "skill": "Rippling Shot: Launches water bombs that inflict Slow and sometimes inflict Sleep. Attacks from adjacent allies can also inflict Slow and Sleep. Deals damage to enemies that wake from Sleep. Morphanessa carries Aura: Water whenever on the battlefield.",
+  "skill": "Rippling Shot: Launches water bombs that inflict Slow and sometimes inflict Sleep. Attacks from adjacent allies can also inflict Slow and Sleep. Deals damage to enemies that wake from Sleep. Morphanessa carries Aura: Water whenever on the field.",
   "description": "Morphanessa's wings call forth the soothing rain that cleanses all things, washing away the unpleasant dirt and grit so the world is as clear as a mirror. All that remains shall be a perfect reflection of that lovely shade of red.",
   "hordeSkills": {
    "level3": {
@@ -7346,6 +7362,7 @@
   },
   "rangeImage": null,
   "skillTypes": [
+   "Heal",
    "Slow"
   ],
   "image": "data/images/tatari/morphanessa.png",
@@ -7518,6 +7535,7 @@
   },
   "rangeImage": null,
   "skillTypes": [
+   "ATK Boost",
    "AoE"
   ],
   "image": "data/images/tatari/blastniff.png",
@@ -7943,7 +7961,7 @@
   "battleRow": null,
   "previousRole": "Same",
   "etymology": "portmanteau of \"slobber\" + \"llama\"",
-  "skill": "Raspberry Party: Shoots small globs of spit at single enemies to deal multiple instances of damage, or a large glob at enemy crowds to deal small AoE damage and inflict Blind.",
+  "skill": "Raspberry Party: Shoots small globs of spit at single enemies to deal multiple instances of damage, or a large glob at enemy crowds to deal small AoE damage and inflict Bind.",
   "description": "Slobberlama tries hard to contribute to the Tatari community. When serving fruit, for example, each piece is carefully licked to make sure they're sweet enough.",
   "hordeSkills": {
    "level3": {
@@ -7962,7 +7980,7 @@
   "rangeImage": null,
   "skillTypes": [
    "AoE",
-   "Blind"
+   "Bind"
   ],
   "image": "data/images/tatari/slobberlama.png",
   "glitterImage": "data/images/glitter/slobberlama.png",
@@ -7987,7 +8005,7 @@
   "battleRow": null,
   "previousRole": "Same",
   "etymology": "portmanteau of \"ptooie\" + \"llama\"",
-  "skill": "Spit Storm: Shoots small globs of spit at single enemies to deal multiple instances of damage, or a large glob at enemy crowds to deal small AoE damage and inflict Blind. Also creates a Slow Zone.",
+  "skill": "Spit Storm: Shoots small globs of spit at single enemies to deal multiple instances of damage, or a large glob at enemy crowds to deal small AoE damage and inflict Bind. Also creates a Slow Zone.",
   "description": "Ptooielama's messy fur might be hiding moldy cookies and long-lost socks. But when in trouble, you can bet that you're getting the stickiest, yet gentlest nuzzle.",
   "hordeSkills": {
    "level3": {
@@ -8006,7 +8024,7 @@
   "rangeImage": null,
   "skillTypes": [
    "AoE",
-   "Blind",
+   "Bind",
    "Slow"
   ],
   "image": "data/images/tatari/ptooielama.png",
@@ -8032,7 +8050,7 @@
   "battleRow": null,
   "previousRole": "Same",
   "etymology": null,
-  "skill": "Drool Doozy: Shoots small globs of spit at single enemies to deal multiple instances of damage, or a large glob at enemy crowds to deal small AoE damage and inflict Blind. Also creates a Slow Zone. Blechlama carries Aura: Grass whenever on the field.",
+  "skill": "Drool Doozy: Shoots small globs of spit at single enemies to deal multiple instances of damage, or a large glob at enemy crowds to deal small AoE damage and inflict Bind. Also creates a Slow Zone. Blechlama carries Aura: Grass whenever on the field.",
   "description": "All that overgrown fur is home to a thriving micro ecosystem. Don't shy away when Blechlama charges at you carrying the raw, powerful scent of nature-embrace the call of the untamed wild!",
   "hordeSkills": {
    "level3": {
@@ -8051,7 +8069,7 @@
   "rangeImage": null,
   "skillTypes": [
    "AoE",
-   "Blind",
+   "Bind",
    "HP Boost",
    "Slow"
   ],
@@ -8094,7 +8112,7 @@
     "text": "Drops an octopus nuke that deals large AoE damage. Prioritizes attacking the weakest boss and deals extra damage to the center of the battlefield."
    }
   },
-  "rangeImage": null,
+  "rangeImage": "data/images/range/dumbopus.jpg",
   "skillTypes": [
    "AoE",
    "Summon"
@@ -8210,7 +8228,7 @@
   "battleRow": null,
   "previousRole": "Same",
   "etymology": null,
-  "skill": "The King's Fish: Launches a water orb and sometimes a large water orb that deals small AoE damage. Can summon an Octobuddy that deals large AoE damage when knocked down. Lordopus carries Aura: Water whenever on the battlefield.",
+  "skill": "The King's Fish: Launches a water orb and sometimes a large water orb that deals small AoE damage. Can summon an Octobuddy that deals large AoE damage when knocked down. Lordopus carries Aura: Water whenever on the field.",
   "description": "The king is crowned, and the chaotic tentacles of the past are now the throne of the sovereign. With just one thought, Lordopus can command the ebb and flow of all the seas.",
   "hordeSkills": {
    "level3": {
@@ -8229,6 +8247,7 @@
   "rangeImage": null,
   "skillTypes": [
    "AoE",
+   "Heal",
    "Summon"
   ],
   "image": "data/images/tatari/lordopus.png",
@@ -8566,7 +8585,7 @@
   "previousRole": "None",
   "etymology": null,
   "skill": "Stellar Slash: Swipes claws to deal large AoE damage. Sometimes launches a heavy attack that inflicts Stun and Knockback on enemies to force them into adjacent rows, or inflicts Shredded on enemies that cannot be knocked back. Armavolve carries Aura: Rock whenever on the field.",
-  "description": "",
+  "description": "Armavolve is secretly using those massive claws to drill all the way to the Earth's core. It's time for the entire planet to get overhauled!",
   "hordeSkills": {
    "level3": {
     "name": "Shredding Stab",
@@ -8582,10 +8601,16 @@
    }
   },
   "rangeImage": null,
-  "skillTypes": [],
+  "skillTypes": [
+   "AoE",
+   "DMG Reduction",
+   "Knockback",
+   "Shredded",
+   "Stun"
+  ],
   "image": "data/images/tatari/armavolve.png",
   "glitterImage": "data/images/glitter/armavolve.png",
-  "wikiUrl": null
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Armavolve"
  },
  {
   "name": "Zaplet",
@@ -8910,7 +8935,7 @@
   "battleRow": null,
   "previousRole": "Tank",
   "etymology": "portmanteau of \"dagon\" + \"deep\"",
-  "skill": "Dagon's Abyss: Summons waves that inflict Pull and a whirlpool that deals small AoE damage. If multiple enemies are Pulled, the whirlpool inflicts Stun and stackable Tidesurge: Weak. Dagondeep carries Aura: Water whenever on the battlefield.",
+  "skill": "Dagon's Abyss: Summons waves that inflict Pull and a whirlpool that deals small AoE damage. If multiple enemies are Pulled, the whirlpool inflicts Stun and stackable Tidesurge: Weak. Dagondeep carries Aura: Water whenever on the field.",
   "description": "Dagondeep is the living tide, a presence that haunts dreams with quiet terror. An ancient body encased in layered scales of armor, each movement echoes the tremors of R'lyeh. Now, the webbed hand beckons: Come, master. There is no need to breathe beneath the sea... and the rent is far cheaper.",
   "hordeSkills": {
    "level3": {
@@ -8929,6 +8954,8 @@
   "rangeImage": null,
   "skillTypes": [
    "AoE",
+   "Heal",
+   "Pull",
    "Stun"
   ],
   "image": "data/images/tatari/dagondeep.png",
@@ -9823,6 +9850,7 @@
   },
   "rangeImage": null,
   "skillTypes": [
+   "ATK Boost",
    "AoE",
    "Burn"
   ],
@@ -10378,7 +10406,7 @@
   ],
   "battleRow": null,
   "previousRole": "None",
-  "etymology": null,
+  "etymology": "portmanteau of \"ring\" + \"tail\"",
   "skill": "Bushy Debut: Orders Lackeys to continuously deal AoE damage. After Lackeys return, they provide healing and Vigilante: ATK Boost to allies within a small area.",
   "description": "Ringtail is an expert at finding things without owners somehow. Cookies left on the bakery counter, fresh fruit from the market... and since everything's shared among four, Ringtail always makes a point to grab a couple extra.",
   "hordeSkills": {
@@ -10468,7 +10496,7 @@
   ],
   "battleRow": null,
   "previousRole": "None",
-  "etymology": null,
+  "etymology": "portmanteau of \"zorro\" + \"rock\"",
   "skill": "Myriad Masks: Orders Lackeys to continuously deal large AoE damage. After Lackeys return, they provide healing and Vigilante: ATK Boost to allies within the area.",
   "description": "Zorrock is no lowly thief, but a con artist who plans out the perfect style, timing, and escape route. The moment people notice something's gone missing-that's when Zorrock makes a dramatic entrance up high, leaving onlookers stunned before disappearing without a trace.",
   "hordeSkills": {
@@ -10513,7 +10541,7 @@
   ],
   "battleRow": null,
   "previousRole": "None",
-  "etymology": null,
+  "etymology": "portmanteau of \"phantom\" + \"thief\"",
   "skill": "The Final Act: Orders Lackeys to continuously deal large AoE damage. After Lackeys return, they provide healing and Vigilante: ATK Boost to allies within the area. Phantothief carries Aura: Rock whenever on the field.",
   "description": "If you want to take on Phantothief, keep a tight watch on the cookies, keys, and other pretty trinkets in your pocket. Between the seductive smiles and gestures, however, this handsome thief just might snatch something even more precious. Someone's heart, perhaps?",
   "hordeSkills": {
@@ -10603,7 +10631,7 @@
   ],
   "battleRow": null,
   "previousRole": "None",
-  "etymology": null,
+  "etymology": "portmanteau of \"blubber\" + \"bubbles\"",
   "skill": "Flowing Melodies: Launches sound waves and sometimes launches larger surging waves. Allies in contact will receive healing and stackable Joysong: DMG Boost & DMG Reduction.",
   "description": "Each time Blubbles returns to the bay, small wooden planks carrying flowers and seashells float across the water. The petals scatter and drift as Blubbles swims through, leaving the harbor a little liveleier than before.",
   "hordeSkills": {
@@ -10648,7 +10676,7 @@
   ],
   "battleRow": null,
   "previousRole": "None",
-  "etymology": null,
+  "etymology": "portmanteau of \"aqua\" + \"ariel\"",
   "skill": "Sweet Symphony: Launches sound waves and often launches larger surging waves. Allies in contact will receive healing and stackable Joysong: DMG Boost & DMG Reduction.",
   "description": "When Aquariel leaps out of water, the vibrant colors of rainbows would follow, skipping across the waves and into the distance. For those who are lucky enough to witness it, it is believed that good fortune will soon arrive on the sea breeze.",
   "hordeSkills": {
@@ -10737,10 +10765,10 @@
    "Popafam"
   ],
   "battleRow": null,
-  "previousRole": null,
-  "etymology": null,
+  "previousRole": "None",
+  "etymology": "portmanteau of \"possum\" + \"papa\"",
   "skill": "Popa Knows Best: Ponders possum life and carries Possum: DMG Reduction & Heal Reduction. Sometimes Plays Dead to continuously deal AoE damage nearby.",
-  "description": "The outside world was almost within reach, but no matter what Popa tried, the window wouldn't budge. Nothing to do but stand tall, watch the sky grow dark, and jest let things be.",
+  "description": "The outside world was almost within reach, but no matter what Popa tried, the window wouldn't budge. Nothing to do but stand tall, watch the sky grow dark, and just let things be.",
   "hordeSkills": {
    "level3": {
     "name": "Possum Support",
@@ -10756,10 +10784,13 @@
    }
   },
   "rangeImage": null,
-  "skillTypes": [],
+  "skillTypes": [
+   "AoE",
+   "DMG Reduction"
+  ],
   "image": "data/images/tatari/popa.png",
   "glitterImage": "data/images/glitter/popa.png",
-  "wikiUrl": null
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Popa"
  },
  {
   "name": "Popapouch",
@@ -10778,8 +10809,8 @@
    "Popafam"
   ],
   "battleRow": null,
-  "previousRole": null,
-  "etymology": null,
+  "previousRole": "None",
+  "etymology": "portmanteau of \"possum\" + \"papa\" + \"pouch\"",
   "skill": "Pouch Trouble: Ponders possum life and carries Possum: DMG Reduction & Heal Reduction. Sometimes Plays Dead to continuously deal AoE damage nearby. Entrusts the baby to 1 ally, granting them Possum: ATK & DEF Boost.",
   "description": "The responsibility that comes with a baby isn't something that can be canceled or delayed. Whenever Popapouch wants to take a break, a gentle tug would serve as a reminder that this is a job for life.",
   "hordeSkills": {
@@ -10797,10 +10828,15 @@
    }
   },
   "rangeImage": null,
-  "skillTypes": [],
+  "skillTypes": [
+   "ATK Boost",
+   "AoE",
+   "DEF Boost",
+   "DMG Reduction"
+  ],
   "image": "data/images/tatari/popapouch.png",
   "glitterImage": "data/images/glitter/popapouch.png",
-  "wikiUrl": null
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Popapouch"
  },
  {
   "name": "Popagrind",
@@ -10819,10 +10855,10 @@
    "Popafam"
   ],
   "battleRow": null,
-  "previousRole": null,
-  "etymology": null,
+  "previousRole": "None",
+  "etymology": "portmanteau of \"possum\" + \"papa\" + \"grind\"",
   "skill": "The Grind Goes On: Ponders possum life and carries Possum: DMG Reduction & Heal Reduction. Sometimes Plays Dead to continuously deal AoE damage nearby. Entrusts babies to 2 allies, granting them Possum: ATK & DEF Boost.",
-  "description": "Whenever Popagrind hits the streets carrying the lil' ones, passing males would all turn to look. But this is nothing. Being a parent doesn't cost you your dignity, only your sleep- and raising two babies just...",
+  "description": "Whenever Popagrind hits the streets carrying the lil' ones, passing males would all turn to look. But this is nothing. Being a parent doesn't cost you your dignity, only your sleep- and raising two babies just makes the loss more complete.",
   "hordeSkills": {
    "level3": {
     "name": "Possum Support",
@@ -10838,10 +10874,15 @@
    }
   },
   "rangeImage": null,
-  "skillTypes": [],
+  "skillTypes": [
+   "ATK Boost",
+   "AoE",
+   "DEF Boost",
+   "DMG Reduction"
+  ],
   "image": "data/images/tatari/popagrind.png",
   "glitterImage": "data/images/glitter/popagrind.png",
-  "wikiUrl": null
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Popagrind"
  },
  {
   "name": "Popafam",
@@ -10860,10 +10901,10 @@
    "Popafam"
   ],
   "battleRow": null,
-  "previousRole": null,
-  "etymology": null,
+  "previousRole": "None",
+  "etymology": "portmanteau of \"possum\" + \"papa\" + \"family\"",
   "skill": "All for the Fam: Ponders possum life and carries Possum: DMG Reduction & Heal Reduction. Sometimes Plays Dead to continuously deal AoE damage nearby. Entrusts babies to 3 allies, granting them Possum: ATK & DEF Boost. Popafam carries Aura: Rock whenever on the field.",
-  "description": "Before, hitting a dead end meant giving up. But now, Popafam knows to carry on no matter how many obstacles need to be faced. With time, come true understanding of your responsibility.",
+  "description": "Before, hitting a dead end meant giving up. But now, Popafam knows to carry on no matter how many obstacles need to be faced. With time, comes true understanding of your responsibility.",
   "hordeSkills": {
    "level3": {
     "name": "Possum Support",
@@ -10879,10 +10920,15 @@
    }
   },
   "rangeImage": null,
-  "skillTypes": [],
+  "skillTypes": [
+   "ATK Boost",
+   "AoE",
+   "DEF Boost",
+   "DMG Reduction"
+  ],
   "image": "data/images/tatari/popafam.png",
   "glitterImage": "data/images/glitter/popafam.png",
-  "wikiUrl": null
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Popafam"
  },
  {
   "name": "Bonobean",
@@ -11268,14 +11314,17 @@
   "battleRow": null,
   "previousRole": "None",
   "etymology": null,
-  "skill": "Chicken Came First: Throws stones to deal single-target damage. Sometimes throws an egg to the front-most ally in the same column, hatching a chick that deals small AOE damage and grants allies in range Egg: DEF Boost.",
+  "skill": "Chicken Came First: Throws stones to deal single-target damage. Sometimes throws an egg to the front-most ally in the same column, hatching a chick that deals small AoE damage and grants allies in range Egg: DEF Boost.",
   "description": "Cah-Caw! Roost's red comb sways while on the lookout for eggs, scouring every corner to pick them up one by one. Even those that refuse to warm up no matter what.",
   "hordeSkills": null,
   "rangeImage": null,
-  "skillTypes": [],
+  "skillTypes": [
+   "AoE",
+   "DEF Boost"
+  ],
   "image": "data/images/tatari/roost.png",
-  "glitterImage": null,
-  "wikiUrl": null
+  "glitterImage": "data/images/glitter/roost.png",
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Roost"
  },
  {
   "name": "Rocker",
@@ -11296,14 +11345,17 @@
   "battleRow": null,
   "previousRole": "None",
   "etymology": null,
-  "skill": "Egg Came First: Throws stones to deal single-target damage. Sometimes throws an egg to the front-most ally in the same column, hatching a chick that deals AOE damage and grants allies in range Egg: DEF Boost.",
+  "skill": "Egg Came First: Throws stones to deal single-target damage. Sometimes throws an egg to the front-most ally in the same column, hatching a chick that deals AoE damage and grants allies in range Egg: DEF Boost.",
   "description": "Why isn't the sun up yet? Rocker's piercing screeches are each louder than the last. Not until the lazy morning sun crests the mountaintop does Rocker finally fluff those feathers in satisfaction. As expected, the dawn needed a hero.",
   "hordeSkills": null,
   "rangeImage": null,
-  "skillTypes": [],
-  "image": null,
-  "glitterImage": null,
-  "wikiUrl": null
+  "skillTypes": [
+   "AoE",
+   "DEF Boost"
+  ],
+  "image": "data/images/tatari/rocker.png",
+  "glitterImage": "data/images/glitter/rocker.png",
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Rocker"
  },
  {
   "name": "Deluroo",
@@ -11324,14 +11376,17 @@
   "battleRow": null,
   "previousRole": "None",
   "etymology": null,
-  "skill": "Chicken AND Egg: Throws stones to deal single-target damage. Sometimes throws an egg to the front-most ally in the same column, hatching a chick that deals large AOE damage and grants allies in range Egg: DEF Boost.",
+  "skill": "Chicken AND Egg: Throws stones to deal single-target damage. Sometimes throws an egg to the front-most ally in the same column, hatching a chick that deals large AoE damage and grants allies in range Egg: DEF Boost.",
   "description": "Anomaly detected in the grass ahead! Stance lowered, comb standing on end, Deluroo locks onto the suspicious shadow. Creeping closer... Three steps, two, and one... Oh, it's just a scarecrow.",
   "hordeSkills": null,
   "rangeImage": null,
-  "skillTypes": [],
-  "image": null,
-  "glitterImage": null,
-  "wikiUrl": null
+  "skillTypes": [
+   "AoE",
+   "DEF Boost"
+  ],
+  "image": "data/images/tatari/deluroo.png",
+  "glitterImage": "data/images/glitter/deluroo.png",
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Deluroo"
  },
  {
   "name": "Wacuckoo",
@@ -11352,12 +11407,379 @@
   "battleRow": null,
   "previousRole": "None",
   "etymology": null,
-  "skill": "Chicken Eggcellence: Throws stones to deal single-target damage. Sometimes throws an egg to the front-most ally in the same column, hatching a chick that deals large AOE damage and grants allies in range Egg: DEF Boost. Wacuckoo carries Aura: Fire whenever on the field.",
+  "skill": "No Chicken No Egg: Throws stones to deal single-target damage. Sometimes throws an egg to the front-most ally in the same column, hatching a chick that deals large AoE damage and grants allies in range Egg: DEF Boost. Wacuckoo carries Aura: Fire whenever on the field.",
   "description": "A fierce gale sweeps the wilderness, leaving only a single, lone figure marching against the wind, with wings spread to challenge the storm clouds above. Following a long cry, the heavens clear as radiant light paves the way ahead.",
   "hordeSkills": null,
   "rangeImage": null,
+  "skillTypes": [
+   "ATK Boost",
+   "AoE",
+   "DEF Boost"
+  ],
+  "image": "data/images/tatari/wacuckoo.png",
+  "glitterImage": "data/images/glitter/wacuckoo.png",
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Wacuckoo"
+ },
+ {
+  "name": "Sharpup",
+  "slug": "sharpup",
+  "type": "Rock",
+  "role": "DPS",
+  "tier": 1,
+  "family": "Sharpup",
+  "familyId": 70,
+  "stages": 4,
+  "rarity": "Rare",
+  "evolutionLine": [
+   "Sharpup",
+   "Scrawurst",
+   "Sketchund",
+   "Scribbadger"
+  ],
+  "battleRow": null,
+  "previousRole": "None",
+  "etymology": "portmanteau of \"sharp\" + \"pup\"",
+  "skill": "Swift Lead: Launches a piercing, close-range pencil. The pencil’s damage decreases with distance. Sometimes launches an eraser that dispels enemy buffs.",
+  "description": "Eager to a fault, Sharpup dives headfirst into the bushes. In the time it took other Tatari to scratch an itch, Sharpup has already retrieved a sock, half a cookie, and a few sticky candies.",
+  "hordeSkills": null,
+  "rangeImage": null,
+  "skillTypes": [
+   "Pierce"
+  ],
+  "image": "data/images/tatari/sharpup.png",
+  "glitterImage": "data/images/glitter/sharpup.png",
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Sharpup"
+ },
+ {
+  "name": "Scrawurst",
+  "slug": "scrawurst",
+  "type": "Rock",
+  "role": "DPS",
+  "tier": 2,
+  "family": "Sharpup",
+  "familyId": 70,
+  "stages": 4,
+  "rarity": "Rare",
+  "evolutionLine": [
+   "Sharpup",
+   "Scrawurst",
+   "Sketchund",
+   "Scribbadger"
+  ],
+  "battleRow": null,
+  "previousRole": "None",
+  "etymology": "portmanteau of \"scrawl\" + \"wurst\"",
+  "skill": "Sharp Point: Launches a piercing pencil. The pencil’s damage decreases with distance. Sometimes launches an eraser that dispels enemy buffs.",
+  "description": "Nothing in the world is ever truly lost—it's just hidden somewhere for now. Scrawurst believes this wholeheartedly. Whenever someone needs help finding a lost item, you're sure to spot Scrawurst's busy little rear at work and a trail of crooked pencil marks.",
+  "hordeSkills": null,
+  "rangeImage": null,
+  "skillTypes": [
+   "Pierce"
+  ],
+  "image": "data/images/tatari/scrawurst.png",
+  "glitterImage": "data/images/glitter/scrawurst.png",
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Scrawurst"
+ },
+ {
+  "name": "Sketchund",
+  "slug": "sketchund",
+  "type": "Rock",
+  "role": "DPS",
+  "tier": 3,
+  "family": "Sharpup",
+  "familyId": 70,
+  "stages": 4,
+  "rarity": "Rare",
+  "evolutionLine": [
+   "Sharpup",
+   "Scrawurst",
+   "Sketchund",
+   "Scribbadger"
+  ],
+  "battleRow": null,
+  "previousRole": "None",
+  "etymology": "portmanteau of \"sketch\" + \"hund\"",
+  "skill": "Grand Stroke: Launches a piercing pencil that inflicts stackable Scribble: DEF Down. The pencil’s damage decreases with distance. Sometimes launches an eraser that dispels enemy buffs.",
+  "description": "Lost-and-found radar upgraded! Stretching that body long, Sketchund logs countless clues, including the direction of fallen leaves, the depth of footprints, and even snacks that have mysteriously gone missing... After a quick sniff, Sketchund now trots toward Cindermunk with total confidence.",
+  "hordeSkills": null,
+  "rangeImage": null,
+  "skillTypes": [
+   "Pierce"
+  ],
+  "image": "data/images/tatari/sketchund.png",
+  "glitterImage": "data/images/glitter/sketchund.png",
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Sketchund"
+ },
+ {
+  "name": "Scribbadger",
+  "slug": "scribbadger",
+  "type": "Rock",
+  "role": "DPS",
+  "tier": 4,
+  "family": "Sharpup",
+  "familyId": 70,
+  "stages": 4,
+  "rarity": "Rare",
+  "evolutionLine": [
+   "Sharpup",
+   "Scrawurst",
+   "Sketchund",
+   "Scribbadger"
+  ],
+  "battleRow": null,
+  "previousRole": "None",
+  "etymology": "portmanteau of \"scribble\" + \"badger dog\"",
+  "skill": "Scratch Out: Launches a piercing pencil that inflicts stackable Scribble: DEF Down. The pencil’s damage decreases with distance. Sometimes launches an eraser that dispels enemy buffs. Scribbadger carries Aura: Rock whenever on the field.",
+  "description": "As the pencil tip scratches against the page, a myriad of tangled scribbles eventually all point to a single answer. Whether a treasure lies lost in an abyss or an ally is stranded in a storm, Scribbadger fears neither difficulty nor distance, retrieving every last one. And now, this tracker Tatari rests a chin against your palm, awaiting well-deserved head pats.",
+  "hordeSkills": null,
+  "rangeImage": null,
+  "skillTypes": [
+   "DMG Reduction",
+   "Pierce"
+  ],
+  "image": "data/images/tatari/scribbadger.png",
+  "glitterImage": "data/images/glitter/scribbadger.png",
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Scribbadger"
+ },
+ {
+  "name": "Molludy",
+  "slug": "molludy",
+  "type": "Water",
+  "role": "Specialist",
+  "tier": 1,
+  "family": "Molludy",
+  "familyId": 71,
+  "stages": 4,
+  "rarity": "Rare",
+  "evolutionLine": [
+   "Molludy",
+   "Operla",
+   "Decibella",
+   "Harmoniclam"
+  ],
+  "battleRow": null,
+  "previousRole": "None",
+  "etymology": null,
+  "skill": "Follow My Voice: Carries DEF Boost during Curtain Call. During showtime, sings to continuously deal AoE damage and grant allies Showtime: DMG Boost.",
+  "description": "O sea breeze, just how vast is the land? Do the people there sing their hearts to you as well?",
+  "hordeSkills": null,
+  "rangeImage": null,
+  "skillTypes": [
+   "AoE",
+   "DEF Boost",
+   "DMG Boost"
+  ],
+  "image": "data/images/tatari/molludy.png",
+  "glitterImage": "data/images/glitter/molludy.png",
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Molludy"
+ },
+ {
+  "name": "Operla",
+  "slug": "operla",
+  "type": "Water",
+  "role": "Specialist",
+  "tier": 2,
+  "family": "Molludy",
+  "familyId": 71,
+  "stages": 4,
+  "rarity": "Rare",
+  "evolutionLine": [
+   "Molludy",
+   "Operla",
+   "Decibella",
+   "Harmoniclam"
+  ],
+  "battleRow": null,
+  "previousRole": "None",
+  "etymology": null,
+  "skill": "To Our Song: Carries DEF Boost during Curtain Call. During showtime, grants a Note, then sings to continuously deal AoE damage and grant allies Showtime: DMG Boost.",
+  "description": "Come! Offer a hymn in praise of these wondrous times! Gift the brightest melody to the world, and let every heart leap with joy.",
+  "hordeSkills": null,
+  "rangeImage": null,
+  "skillTypes": [
+   "AoE",
+   "DEF Boost",
+   "DMG Boost"
+  ],
+  "image": "data/images/tatari/operla.png",
+  "glitterImage": "data/images/glitter/operla.png",
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Operla"
+ },
+ {
+  "name": "Decibella",
+  "slug": "decibella",
+  "type": "Water",
+  "role": "Specialist",
+  "tier": 3,
+  "family": "Molludy",
+  "familyId": 71,
+  "stages": 4,
+  "rarity": "Rare",
+  "evolutionLine": [
+   "Molludy",
+   "Operla",
+   "Decibella",
+   "Harmoniclam"
+  ],
+  "battleRow": null,
+  "previousRole": "None",
+  "etymology": null,
+  "skill": "Beneath the Depths: Carries DEF Boost during Curtain Call. During showtime, grants a Melody, then sings to continuously deal AoE damage and grant allies Showtime: DMG Boost.",
+  "description": "Do not shed tears, dear friend, parting is but an overture. O curtain, fall a little later, so that those reunited may finish all words left unsaid.",
+  "hordeSkills": null,
+  "rangeImage": null,
+  "skillTypes": [
+   "AoE",
+   "DEF Boost",
+   "DMG Boost",
+   "Heal"
+  ],
+  "image": "data/images/tatari/decibella.png",
+  "glitterImage": "data/images/glitter/decibella.png",
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Decibella"
+ },
+ {
+  "name": "Harmoniclam",
+  "slug": "harmoniclam",
+  "type": "Water",
+  "role": "Specialist",
+  "tier": 4,
+  "family": "Molludy",
+  "familyId": 71,
+  "stages": 4,
+  "rarity": "Rare",
+  "evolutionLine": [
+   "Molludy",
+   "Operla",
+   "Decibella",
+   "Harmoniclam"
+  ],
+  "battleRow": null,
+  "previousRole": "None",
+  "etymology": null,
+  "skill": "Where None Shall Sleep: Carries DEF Boost during Curtain Call. During showtime, grants a Melody, then sings to continuously deal AoE damage and grant allies Showtime: DMG Boost. Harmoniclam carries Aura: Water whenever on the field.",
+  "description": "Begone, O dark night! Until dawn rises and countless waves sing in chorus, listen as applause echoes even from distant shores! One more song, just one more song...",
+  "hordeSkills": null,
+  "rangeImage": null,
+  "skillTypes": [
+   "AoE",
+   "DEF Boost",
+   "DMG Boost",
+   "Heal"
+  ],
+  "image": "data/images/tatari/harmoniclam.png",
+  "glitterImage": "data/images/glitter/harmoniclam.png",
+  "wikiUrl": "https://clashofcritters.wiki.gg/wiki/Harmoniclam"
+ },
+ {
+  "name": "Goldie",
+  "slug": "goldie",
+  "type": "Lightning",
+  "role": "Support",
+  "tier": 1,
+  "family": "Goldie",
+  "familyId": 72,
+  "stages": 4,
+  "rarity": "Rare",
+  "evolutionLine": [
+   "Goldie",
+   "Goldfluff",
+   "Goldfrizz",
+   "Goldking"
+  ],
+  "battleRow": null,
+  "previousRole": "None",
+  "etymology": null,
+  "skill": "Look, Frisbee!: Fetches a thrown frisbee then returns, dealing damage to hit enemies and inflicting DEF Down. While returning, grants allies along the way Retriever: ATK Boost.",
+  "description": "",
+  "hordeSkills": null,
+  "rangeImage": null,
   "skillTypes": [],
-  "image": null,
+  "image": "data/images/tatari/goldie.png",
+  "glitterImage": null,
+  "wikiUrl": null
+ },
+ {
+  "name": "Goldfluff",
+  "slug": "goldfluff",
+  "type": "Lightning",
+  "role": "Support",
+  "tier": 2,
+  "family": "Goldie",
+  "familyId": 72,
+  "stages": 4,
+  "rarity": "Rare",
+  "evolutionLine": [
+   "Goldie",
+   "Goldfluff",
+   "Goldfrizz",
+   "Goldking"
+  ],
+  "battleRow": null,
+  "previousRole": "None",
+  "etymology": null,
+  "skill": "Run, Goldie!: Fetches a thrown frisbee then returns, dealing damage to hit enemies and inflicting DEF Down. While returning, heals allies along the way and grants them Retriever: ATK Boost.",
+  "description": "",
+  "hordeSkills": null,
+  "rangeImage": null,
+  "skillTypes": [],
+  "image": "data/images/tatari/goldfluff.png",
+  "glitterImage": null,
+  "wikiUrl": null
+ },
+ {
+  "name": "Goldfrizz",
+  "slug": "goldfrizz",
+  "type": "Lightning",
+  "role": "Support",
+  "tier": 3,
+  "family": "Goldie",
+  "familyId": 72,
+  "stages": 4,
+  "rarity": "Rare",
+  "evolutionLine": [
+   "Goldie",
+   "Goldfluff",
+   "Goldfrizz",
+   "Goldking"
+  ],
+  "battleRow": null,
+  "previousRole": "None",
+  "etymology": null,
+  "skill": "Goldie's Got It!: Fetches a thrown frisbee then returns, dealing damage to hit enemies and inflicting DEF Down. While returning, gains Retriever: Block Shield, then heals allies along the way and grants them Retriever: ATK Boost.",
+  "description": "",
+  "hordeSkills": null,
+  "rangeImage": null,
+  "skillTypes": [],
+  "image": "data/images/tatari/goldfrizz.png",
+  "glitterImage": null,
+  "wikiUrl": null
+ },
+ {
+  "name": "Goldking",
+  "slug": "goldking",
+  "type": "Lightning",
+  "role": "Support",
+  "tier": 4,
+  "family": "Goldie",
+  "familyId": 72,
+  "stages": 4,
+  "rarity": "Rare",
+  "evolutionLine": [
+   "Goldie",
+   "Goldfluff",
+   "Goldfrizz",
+   "Goldking"
+  ],
+  "battleRow": null,
+  "previousRole": "None",
+  "etymology": null,
+  "skill": "???: Fetches a thrown frisbee then returns, dealing damage to hit enemies and inflicting DEF Down. While returning, gains Retriever: Block Shield, then heals allies along the way and grants them Retriever: ATK Boost. Goldking carries Aura: Lightning whenever on the field.",
+  "description": "",
+  "hordeSkills": null,
+  "rangeImage": null,
+  "skillTypes": [],
+  "image": "data/images/tatari/goldking.png",
   "glitterImage": null,
   "wikiUrl": null
  }

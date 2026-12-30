@@ -1,27 +1,27 @@
 {
   "source": "https://clashofcritters.wiki.gg/wiki/Tatari",
-  "scrapedAt": "2026-10-09",
+  "scrapedAt": "2026-12-30",
   "counts": {
-    "tatari": 260,
-    "families": 70,
+    "tatari": 272,
+    "families": 73,
     "byType": {
       "Fire": 52,
       "Grass": 52,
-      "Lightning": 52,
-      "Rock": 52,
-      "Water": 52
+      "Lightning": 56,
+      "Rock": 56,
+      "Water": 56
     },
     "byRole": {
-      "DPS": 96,
+      "DPS": 100,
       "Guardian": 50,
       "Healer": 20,
-      "Specialist": 20,
-      "Support": 40,
+      "Specialist": 24,
+      "Support": 44,
       "Tank": 34
     },
     "byRarity": {
       "Common": 20,
-      "Rare": 240
+      "Rare": 252
     }
   },
   "types": [
@@ -62,9 +62,11 @@
     }
   },
   "skillTypeInfo": {
-    "ATK Boost": "The Skills with ATK Boost effect can buff the ATK stat of the affected ally(s).",
+    "ATK Boost": "The Skills with ATK Boost effect can buff the ATK stat of the affected ally(s). All Tier 4 Fire Tatari carry Aura: Fire, which boosts ATK for all allies. The effect for non-Fire allies is reduced by 50%. Aura: Fire can be stacked, but cannot take effect in some game modes.",
     "ATK Speed Boost": "All Tier 4 Lightning Tatari carry Aura: Lightning, which provides all allies with Attack Speed Boost. The effect for non-Lightning allies is reduced by 50%. Aura: Lightning can be stacked, but cannot take effect in some game modes.",
     "AoE": "The AoE (Area of Effect) attack inflicts damages to multiple enemies in the range at once. This skill type usually comes with wider attack range or/and longer attack distance, but also with slower attack speed.",
+    "Bind": "The Bind skill causes enemies to be unable to move for a brief amount of time. Not to be confused with the skill type called Blind.",
+    "Blind": "The Blind skill causes attacks from enemies to no longer deal damage for a short amount of time. Not to be confused with the skill type called Bind.",
     "Burn": "The Skills with Burn effect inflict Fire type damage over time.",
     "Chain": "The Chain attack inflicts damages to multiple enemies as the strike bounces to another nearby enemy across lanes multiple times.",
     "DEF Boost": "The Skills with DEF Boost effect can buff the Defense stat of the affected ally(s).",

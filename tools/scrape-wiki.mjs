@@ -41,6 +41,12 @@ const ROLE_CANON = {
   same: 'Same', none: 'None', '': null,
 };
 
+// Two Tatari whose own wiki page goes by another name, and two range diagrams
+// filed under a spelling of their own.
+const PAGE_OF = { Firefox: 'Flametail', Lullelly: 'Lullely' };
+const RANGE_FILE = { Waddledo: 'Waddledoo Attack Range.png', Dumbopus: 'Dumbopus.attack.range..png' };
+const rangeFile = (t) => RANGE_FILE[t.name] ?? `${t.name} Attack Range.png`;
+
 // ---------------------------------------------------------------- http
 
 async function api(params) {
@@ -149,7 +155,7 @@ function parseRoster(text) {
       previousRole: role(c[5]),
       skill: plain(c[6]),
       description: plain(c[7]),
-      wikiUrl: linked ? `${WIKI}/wiki/${encodeURIComponent(name.replace(/ /g, '_'))}` : null,
+      wikiUrl: linked ? `${WIKI}/wiki/${encodeURIComponent((PAGE_OF[name] ?? name).replace(/ /g, '_'))}` : null,
       sourceFile: fileName(c[0]),
       glitterSourceFile: /^\s*N\/A/i.test(c[1]) ? null : glitter,
     });
@@ -272,8 +278,9 @@ async function fetchZoboSprites(list, thumbs) {
   const missing = [];
   for (const z of list) {
     const url = z.sourceFile && thumbs.get(z.sourceFile);
-    if (!url) { missing.push(z.name); continue; }
     const dest = path.join(dir, `${z.slug}.png`);
+    // Some boss art came from players before the wiki had any (boss-order.json).
+    if (!url && !(await stat(dest).catch(() => null))) { missing.push(z.name); continue; }
     try {
       await stat(dest);                     // already on disk: leave it alone
     } catch {
@@ -550,7 +557,7 @@ async function fetchRangeImages(list) {
   const dir = path.join(ROOT, 'data/images/range');
   await mkdir(dir, { recursive: true });
 
-  const wanted = list.map((t) => `${t.name} Attack Range.png`);
+  const wanted = list.map(rangeFile);
   const thumbs = await resolveThumbs(wanted, RANGE_WIDTH);
 
   let done = 0, missing = 0;
@@ -558,7 +565,7 @@ async function fetchRangeImages(list) {
   const worker = async () => {
     while (jobs.length) {
       const t = jobs.shift();
-      const url = thumbs.get(`${t.name} Attack Range.png`);
+      const url = thumbs.get(rangeFile(t));
       if (!url) { missing++; continue; }
       // Downloaded as PNG, shipped as JPEG: normalize_images.py re-encodes them
       // and deletes the original, so the recorded path is the one that survives.
@@ -610,30 +617,26 @@ async function fetchIcons() {
 // ---------------------------------------------------------------- main
 
 /*
- * What the game shows and the wiki's Tatari table leaves blank: read off the
- * game, filled in only where the wiki has nothing, so the wiki still wins once
- * it catches up (then delete the entry). Roles are per line, skills per Tatari.
- * Popa line: read on 2026-10-11 off the game's panels (shield badge: Tank).
+ * Read off the game's own panels where the wiki's table says something else. The
+ * game wins: these replace the wiki's value on every run. Once the wiki says the
+ * same, the run names the entry so it can be deleted.
  */
 const FROM_GAME = {
-  roles: { Popa: 'Tank' },
   skills: {
-    popa: 'Popa Knows Best: Ponders possum life and carries Possum: DMG Reduction & Heal Reduction. '
-      + 'Sometimes Plays Dead to continuously deal AoE damage nearby.',
-    popapouch: "Pouch Trouble: Ponders possum life and carries Possum: DMG Reduction & Heal Reduction. Sometimes Plays Dead to continuously deal AoE damage nearby. Entrusts the baby to 1 ally, granting them Possum: ATK & DEF Boost.",
     popagrind: "The Grind Goes On: Ponders possum life and carries Possum: DMG Reduction & Heal Reduction. Sometimes Plays Dead to continuously deal AoE damage nearby. Entrusts babies to 2 allies, granting them Possum: ATK & DEF Boost.",
     popafam: "All for the Fam: Ponders possum life and carries Possum: DMG Reduction & Heal Reduction. Sometimes Plays Dead to continuously deal AoE damage nearby. Entrusts babies to 3 allies, granting them Possum: ATK & DEF Boost. Popafam carries Aura: Rock whenever on the field.",
+    armavolve: "Stellar Slash: Swipes claws to deal large AoE damage. Sometimes launches a heavy attack that inflicts Stun and Knockback on enemies to force them into adjacent rows, or inflicts Shredded on enemies that cannot be knocked back. Armavolve carries Aura: Rock whenever on the field.",
   },
+  // Their panels show a Shredded box; the wiki dropped the tag.
+  skillTypes: { clawzor: ['Shredded'], dreadclaw: ['Shredded'], cribking: ['Shredded'] },
 };
 function fillFromGame(list) {
-  const stale = [];
   for (const t of list) {
-    const role = FROM_GAME.roles[t.family];
-    if (role) { if (t.role) stale.push(`${t.name} role`); else t.role = role; }
     const skill = FROM_GAME.skills[t.slug];
-    if (skill) { if (t.skill) stale.push(`${t.name} skill`); else t.skill = skill; }
+    if (!skill) continue;
+    if (t.skill === skill) console.warn(`  the wiki now agrees on ${t.name}'s skill: drop it from FROM_GAME`);
+    t.skill = skill;
   }
-  if (stale.length) console.warn(`  the wiki now has ${stale.join(', ')}: drop them from FROM_GAME`);
 }
 
 async function main() {
@@ -666,7 +669,8 @@ async function main() {
   const { byName: skillTypes, describes: skillTypeInfo } = await parseSkillTypes();
   let typed = 0;
   for (const t of list) {
-    t.skillTypes = skillTypes.get(t.name) ?? [];
+    t.skillTypes = [...new Set([...(skillTypes.get(PAGE_OF[t.name] ?? t.name) ?? []),
+      ...(FROM_GAME.skillTypes[t.slug] ?? [])])].sort();
     if (t.skillTypes.length) typed++;
   }
   console.log(`  ${new Set([...skillTypes.values()].flat()).size} distinct types, on ${typed}/${list.length} Tatari`);
@@ -748,7 +752,10 @@ async function main() {
     console.log(`  sprites: ${got}/${zobos.length}`);
     if (missing.length) console.log(`  no image on the wiki: ${missing.join(', ')}`);
   } else {
-    for (const z of zobos) if (z.sourceFile) z.image = `data/images/zobo/${z.slug}.png`;
+    for (const z of zobos) {
+      const file = `data/images/zobo/${z.slug}.png`;
+      if (z.sourceFile || await stat(path.join(ROOT, file)).catch(() => null)) z.image = file;
+    }
   }
   await writeFile(path.join(ROOT, 'data/zobos.json'), JSON.stringify(zobos, null, 1) + '\n');
 

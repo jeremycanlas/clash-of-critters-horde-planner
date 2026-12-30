@@ -504,17 +504,16 @@ access to run. Community does: it is the one page that talks to a service.
 
 | File | Contents |
 | --- | --- |
-| `data/tatari.json` | 248 Tatari: type, role, tier, evolution line, rarity, skill, flavour text, etymology |
+| `data/tatari.json` | 272 Tatari: type, role, tier, evolution line, rarity, skill, flavour text, etymology |
 | `data/meta.json` | type and role lists, the type-effectiveness chart, what each skill type does, counts, grid size, level cap |
 | `data/aliases.json` | community nicknames and the real animal each line is based on, for search |
 | `data/ranges.json` | attack ranges as tile offsets, measured off the diagrams and checked by eye |
-| `data/images/tatari/` | 215 sprites, 200×200 |
-| `data/images/glitter/` | 195 Glitter-form sprites, 200×200 |
+| `data/images/tatari/` | 272 sprites, 200×200 |
+| `data/images/glitter/` | 248 Glitter-form sprites, 200×200 |
 | `data/images/icons/` | the 5 type and 6 role icons, 64×64 |
-| `data/images/range/` | 114 attack-range diagrams from the wiki, 480px wide |
+| `data/images/range/` | 117 attack-range diagrams from the wiki, 480px wide |
 
-Three unreleased Tatari (Kaiseroo, Saberheart and Chomperwraith) have no art on
-the wiki yet and show as their name. The aliases file is the one thing not scraped:
+A Tatari with no art on the wiki yet shows as its name. The aliases file is the one thing not scraped:
 which animal a Tatari is based on isn't published anywhere, so those were inferred
 and some are probably wrong. Corrections welcome.
 
@@ -696,6 +695,9 @@ skills are knowable from the game but not from the wiki. `data/horde-overrides.j
 is where those go, keyed by family name. The wiki always wins: an override only
 fills a family the page has nothing for, and when the page catches up the scraper
 says so by name, which is the cue to delete the entry.
+
+Where the wiki has a value but the game's own panel says otherwise, the game wins:
+those few live in `FROM_GAME` in the scraper, which puts them back on every run.
 
 ### Checking it still works
 

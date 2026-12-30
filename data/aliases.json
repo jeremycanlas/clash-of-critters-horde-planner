@@ -32,7 +32,7 @@
   "Gibber": ["turtle", "tortoise", "shell"],
   "Voltfawn": ["deer", "fawn", "doe", "stag", "antler"],
   "Droppit": ["sea slug", "nudibranch", "sea hare", "aplysia", "slug", "bubble"],
-  "Sparkit": ["fox", "vixen", "kitsune", "nine tails"],
+  "Sparkit": ["fox", "vixen", "kitsune", "nine tails", "flametail"],
   "Goonbug": ["beetle", "scarab", "bug", "mafia", "gangster", "don"],
   "Punchimp": ["chimp", "monkey", "ape", "gorilla", "king kong", "kung fu"],
   "Voltkit": ["wolverine", "badger", "weasel", "ferret"],
@@ -77,5 +77,11 @@
   "Snowcub": ["polar bear", "bear", "cub"],
   "Ringtail": ["raccoon", "ringtail", "thief"],
   "Dolphie": ["dolphin"],
-  "Popa": ["possum", "opossum"]
+  "Popa": ["possum", "opossum"],
+  "Bonobean": ["bonobo", "monkey", "ape", "gorilla", "orangutan", "kong", "banana"],
+  "Wattail": ["beaver", "plug", "battery"],
+  "Roost": ["rooster", "chicken", "cockerel", "bird", "egg"],
+  "Sharpup": ["dachshund", "sausage dog", "dog", "puppy", "pencil"],
+  "Molludy": ["clam", "oyster", "shell", "mermaid", "singer"],
+  "Goldie": ["golden retriever", "retriever", "dog", "puppy", "frisbee"]
 }
