@@ -59,6 +59,7 @@ end $$;
 \i supabase/migrations/054_banquet_check_grace_week.sql
 \i supabase/migrations/055_banquet_likes_from_discord.sql
 \i supabase/migrations/056_banquet_reset_rush.sql
+\i supabase/migrations/059_banquet_you_once.sql
 
 -- Real entries would skew the counts. Gone for this transaction only.
 delete from public.banquet_claims; delete from public.banquet_marks; delete from public.banquet_uids; delete from public.banquet_access; delete from public.banquet_events;
