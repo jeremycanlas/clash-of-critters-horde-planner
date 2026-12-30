@@ -17,8 +17,11 @@ While it is down, anyone who opened the list that day sees their last saved copy
 
 **After an incident**, within 2 days: `python tools/banquet-incident.py archive 2026-12-30`, then fill in its README.
 
-**How many it holds** (30 Dec, test project, lists over twice the live size): 120 people, no failures. 400 people, about a minute of
-stalling as memory ran out, 2% of requests failed. The database itself was idle; the server's memory is the limit.
+**How many it holds** (30 Dec, test project, lists over twice the live size): 120 people, no failures. 400 people twice: once
+about a minute of stalling as memory ran out (the first run on a server idle for weeks), once no failures at all. So 400 usually fits,
+without much to spare. The database itself was idle; the server's memory is the limit. If it stalls again, have pages ask less often in
+a crowd (`every` in banquet_changes: 20, 30, 40 s from 80, 150, 250 pages): 400 people passed twice with that, at a third of the
+requests, but updates show up to 40 s late.
 
 **Before changing the database**: run `sh tools/local-db.sh`, keep the old function, and compare timings before and after.
 A function in a `where` runs once per row unless it is inside `(select ...)`: that was 30 Dec (059).
