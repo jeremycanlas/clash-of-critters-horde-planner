@@ -1086,6 +1086,38 @@ try {
   await dee.page.locator('#bq-app').waitFor({ state: 'visible', timeout: 5000 })
     .catch(() => assert.fail('back by itself once the database answers'));
 
+  // The last list, kept for when the database is down (30 Dec). Dee's own four make the list open to her.
+  const samMe = { name: 'Dee', grp: 1 };
+  const S = (await open(samMe, devices['iPhone SE'])).page;
+  const cards = await S.locator('#bq-cards li[data-key]').count();
+  assert.ok(cards > 0 && await S.evaluate(() => !!localStorage.getItem('coc.banquet.saved.v1')), 'the list is kept');
+  const upBySaved = async (why) => {
+    await S.waitForSelector('#bq-app:not([hidden])', { timeout: 5000 }).catch(() => assert.fail(why));
+    assert.match(await S.locator('#bq-stale:not([hidden])').textContent(), /last saved list/, `${why}: and says it is the saved one`);
+    assert.equal(await S.locator('#bq-cards li[data-key]').count(), cards, `${why}: every card`);
+    assert.ok(await S.locator('#bq-gate').isHidden(), `${why}: no gate over it`);
+  };
+  down = true;
+  await S.reload();
+  await upBySaved('the list down');
+  down = false;
+  await S.clock.runFor(20_000);
+  await S.locator('#bq-stale').waitFor({ state: 'hidden', timeout: 5000 }).catch(() => assert.fail('live again by itself'));
+  samMe.flaky = 99; // the access check itself not answering
+  await S.reload();
+  await S.clock.runFor(6_000);
+  await upBySaved('the check down');
+  samMe.flaky = 0;
+  // Someone else's saved list is never shown.
+  await S.evaluate(() => { const k = 'coc.banquet.saved.v1'; const h = JSON.parse(localStorage.getItem(k)); h.who = 'Eve'; localStorage.setItem(k, JSON.stringify(h)); });
+  down = true;
+  await S.reload();
+  await S.waitForSelector('#bq-gate:not([hidden])');
+  assert.ok(await S.locator('#bq-app').isHidden(), "not someone else's list");
+  down = false;
+  await S.click('#bq-signout');
+  await S.waitForFunction(() => !localStorage.getItem('coc.banquet.saved.v1'), null, { timeout: 5000 }).catch(() => assert.fail('signing out drops it'));
+
   // The sign-in service busy twice: still signed in, and in.
   const ivy = await open({ name: 'Ivy', grp: 1, authFlaky: 2 }, devices['iPhone SE']); // waits for the list itself
   assert.ok(await ivy.page.evaluate(() => !!localStorage.getItem('coc.community.v1')), 'the session kept');

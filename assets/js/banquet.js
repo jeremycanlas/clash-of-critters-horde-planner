@@ -203,13 +203,17 @@ async function start() {
   }
   $('#bq-signout').hidden = false;
   status('Checking your role with Discord…');
+  const slow = setTimeout(showSaved, 5000); // the last list, while a busy database makes up its mind
   const said = await Promise.all(dbs.map(check));
+  clearTimeout(slow);
   const ours = said[dbs.findIndex((d) => !d.profile)];
   if (ours && ours !== 'discord-down') setMember(ours === 'ok');
   // Both servers: whichever let you in opens, and the other says why not.
   const shut = said.map((got, i) => [got, dbs[i]]).filter(([got]) => got !== 'ok');
   if (shut.length === dbs.length) {
     const [got, d] = shut[0];
+    if (passing(got) && showSaved()) return retrySoon(start);
+    if (got === 'no-role' || got === 'signed-out') dropSaved();
     const [head, text] = WHY[got] ?? ['Could not check your access', got];
     gate(combined ? `${d.name}: ${head}` : head, text, got === 'signed-out');
     if (passing(got)) retrySoon(start);
@@ -354,6 +358,7 @@ async function load(round = null, quiet = false) {
   const bad = got.find((x) => !x.ok);
   if (bad && quiet) return failed();
   if (bad && bad.busy) {
+    if (round === null && showSaved()) return retrySoon(() => load(round));
     gate(...WHY.busy, false);
     return retrySoon(() => load(round));
   }
@@ -376,7 +381,44 @@ async function load(round = null, quiet = false) {
   $('#bq-gate').hidden = true;
   $('#bq-app').hidden = false;
   render();
+  offline();
+  saveList();
   if (state.groups) loadCopies();
+}
+
+/* The last list, kept on this device, for when the database is down (30 Dec:
+   seven minutes with nothing to show at the reset). Only the current gold
+   rush, only for the person who loaded it, for a day at most, and gone on
+   signing out or losing the role. Nothing pressed on it is kept: it only shows. */
+const SAVED = 'coc.banquet.saved.v1';
+let savedAt = 0;
+function saveList() {
+  if (state.round !== state.current || !state.shared || ago_(savedAt) < 60 * 1000) return;
+  savedAt = Date.now();
+  try {
+    localStorage.setItem(SAVED + code, JSON.stringify({ at: savedAt, who: whoAmI()?.uid, dbs: dbs.map((d) => [d.name, d.state]) }));
+  } catch { /* full or private mode: no saved list */ }
+}
+function dropSaved() {
+  try { for (const k of Object.keys(localStorage)) if (k.startsWith(SAVED)) localStorage.removeItem(k); } catch { /* nothing kept */ }
+}
+// Shows it, unless a list is up already. False when there is none to show.
+function showSaved() {
+  if (state) return true;
+  let held = null;
+  try { held = JSON.parse(localStorage.getItem(SAVED + code) ?? 'null'); } catch { /* none */ }
+  if (!held?.who || held.who !== whoAmI()?.uid || ago_(held.at) > 864e5
+      || held.dbs.length !== dbs.length || held.dbs.some(([name], i) => name !== dbs[i].name)) return false;
+  held.dbs.forEach(([, st], i) => { dbs[i].state = st; });
+  state = combined ? merge(dbs.map(lift)) : dbs[0].state;
+  reached = held.at;
+  loadSeen(state.round, state.banquets);
+  $('#bq-gate').hidden = true;
+  $('#bq-app').hidden = false;
+  render();
+  $('#bq-stale').hidden = false;
+  $('#bq-stale').textContent = `The site is busy, so this is your last saved list, from ${ago(new Date(held.at).toISOString())}. Presses will not save until it is back. Trying again by itself.`;
+  return true;
 }
 
 /* What changed since the last answer, merged into what is held: the cards
@@ -425,6 +467,7 @@ async function poll() {
   state = combined ? merge(dbs.map(lift)) : dbs[0].state;
   if (changed) diff(before, state);
   render();
+  if (changed) saveList();
   if (changed && state.groups) loadCopies();
 }
 // After your own press: what changed, at once, rather than the whole list.
@@ -1570,6 +1613,6 @@ document.addEventListener('click', async (e) => {
 
 // Back to this address, code and all; with no code it is the address it always was.
 $('#bq-signin').addEventListener('click', () => signIn(`${location.origin}${location.pathname}${location.search}`));
-$('#bq-signout').addEventListener('click', () => { signOut(); setMember(false); location.reload(); });
+$('#bq-signout').addEventListener('click', () => { signOut(); dropSaved(); setMember(false); location.reload(); });
 
 start();
