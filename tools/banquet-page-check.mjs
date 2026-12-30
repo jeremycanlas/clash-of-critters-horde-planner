@@ -28,7 +28,7 @@ try {
 }
 
 const server = spawn('python', ['tools/serve.py', String(PORT)], { cwd: ROOT, stdio: 'ignore' });
-await new Promise((r) => setTimeout(r, 1200));
+for (let i = 0; i < 60 && !await fetch(`http://127.0.0.1:${PORT}/banquet.html`).then((r) => r.ok, () => false); i++) await new Promise((r) => setTimeout(r, 250)); // up to 15 s on a busy PC
 
 // ------------------------------------------------------------------ the stand-in
 
