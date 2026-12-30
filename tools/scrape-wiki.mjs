@@ -731,7 +731,8 @@ async function main() {
   }));
 
   await mkdir(path.join(ROOT, 'data'), { recursive: true });
-  await writeFile(path.join(ROOT, 'data/tatari.json'), JSON.stringify(ordered, null, 1) + '\n');
+  // One Tatari per line: indenting it cost the drafter 50KB, and a diff still reads per Tatari.
+  await writeFile(path.join(ROOT, 'data/tatari.json'), `[\n${ordered.map((t) => JSON.stringify(t)).join(',\n')}\n]\n`);
 
   /*
    * Zobos, in a file of their own rather than folded into tatari.json.

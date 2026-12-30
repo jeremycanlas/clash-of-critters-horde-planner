@@ -72,5 +72,48 @@
       "name": "Incandescent",
       "text": "Periodically builds transmission towers from back to front that shock approaching enemies in turn. Provides allies near towers Gridwork: ATK & DEF Boost."
     }
+  },
+  "_seasonal": "Roost, Sharpup and Molludy: read off the game's Horde panels on 2026-12-30, each description scrolled to its end.",
+  "Roost": {
+    "level3": {
+      "name": "Cock-A-Doodle-Doo!",
+      "text": "Periodically creates solar panels in front where enemies are concentrated, inflicting them with Solar: Slow and dealing continuous damage."
+    },
+    "level5": {
+      "name": "Get Roasted",
+      "text": "Ignites. The smell of roast chicken will spread and grant this Tatari and allies Roast: DEF Boost. After becoming overcooked, removes the buff and recovers HP continuously until the skill can be used again."
+    },
+    "level7": {
+      "name": "Eggs Galore",
+      "text": "Periodically throws giant eggs that turn enemies in range into screaming chickens and inflict Chicken: Fragile on them. Prioritizes throwing at bosses."
+    }
+  },
+  "Sharpup": {
+    "level3": {
+      "name": "Extra Sharp",
+      "text": "Periodically summons a pencil sharpener in front. When projectiles pass through, the sharpener launches extra small pencils to deal damage. When this Tatari's pencils pass through, they fly farther and deal greater damage."
+    },
+    "level5": {
+      "name": "Shaving Grace",
+      "text": "Periodically scatters shavings to the left and right of a pencil sharpener. Passing enemies take damage and are inflicted with Slow. If no pencil sharpener exists on the field, summons one first."
+    },
+    "level7": {
+      "name": "Off the Page",
+      "text": "Sketches the ally 1 tile ahead and summons a Tatari Copy that has all the ally's skills. The Tatari Copy will continuously lose HP."
+    }
+  },
+  "Molludy": {
+    "level3": {
+      "name": "Rising Tides",
+      "text": "When receiving buffs, has a chance to create swelling waves nearby that deal AoE damage and grant allies Applause: ATK Boost."
+    },
+    "level5": {
+      "name": "Guest Performance",
+      "text": "Periodically summons 1 Guest Star."
+    },
+    "level7": {
+      "name": "Foamy Finale",
+      "text": "Transforms into corals and spreads bubbles over a large area ahead. Passing enemies will shatter bubbles, take damage, and become inflicted with Slow. After, transforms back and gains Invincibility."
+    }
   }
 }

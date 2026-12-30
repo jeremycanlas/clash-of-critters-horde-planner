@@ -5072,5 +5072,302 @@
     ]
    ]
   }
+ },
+ "Roost": {
+  "level3": {
+   "name": "Cock-A-Doodle-Doo!",
+   "rows": [
+    [
+     "Min Trigger Interval",
+     "8s"
+    ],
+    [
+     "Max Trigger Interval",
+     "12s"
+    ],
+    [
+     "Duration",
+     "5s"
+    ],
+    [
+     "Damage Factor",
+     "120% of ATK"
+    ],
+    [
+     "Damage Interval",
+     "1s"
+    ],
+    [
+     "Move Speed Reduced",
+     "30%",
+     "Solar: Slow"
+    ]
+   ]
+  },
+  "level5": {
+   "name": "Get Roasted",
+   "rows": [
+    [
+     "Spread Interval",
+     "5s"
+    ],
+    [
+     "Overcook Trigger Condition",
+     "HP is below 60%"
+    ],
+    [
+     "DEF Boost",
+     "30%",
+     "Roast: DEF Boost"
+    ],
+    [
+     "HP Loss Factor",
+     "2% HP"
+    ],
+    [
+     "HP Loss Interval",
+     "1s"
+    ],
+    [
+     "Healing Factor",
+     "5% HP"
+    ],
+    [
+     "Healing Interval",
+     "1s"
+    ]
+   ]
+  },
+  "level7": {
+   "name": "Eggs Galore",
+   "rows": [
+    [
+     "Min Trigger Interval",
+     "18s"
+    ],
+    [
+     "Max Trigger Interval",
+     "28s"
+    ],
+    [
+     "Duration",
+     "6s"
+    ],
+    [
+     "Boost Factor",
+     "120%",
+     "Chicken: Fragile"
+    ]
+   ]
+  }
+ },
+ "Sharpup": {
+  "level3": {
+   "name": "Extra Sharp",
+   "rows": [
+    [
+     "Min Trigger Interval",
+     "7s"
+    ],
+    [
+     "Max Trigger Interval",
+     "9s"
+    ],
+    [
+     "Sharpener Duration",
+     "5.5s"
+    ],
+    [
+     "Small Pencil Damage Factor",
+     "120%"
+    ],
+    [
+     "Pencil Distance Gain",
+     "25%"
+    ],
+    [
+     "Pencil Damage Gain",
+     "40% of ATK"
+    ]
+   ]
+  },
+  "level5": {
+   "name": "Shaving Grace",
+   "rows": [
+    [
+     "Min Trigger Interval",
+     "10s"
+    ],
+    [
+     "Max Trigger Interval",
+     "15s"
+    ],
+    [
+     "Pencil Shaving Duration",
+     "8s"
+    ],
+    [
+     "Damage Factor",
+     "500%"
+    ],
+    [
+     "Speed Change",
+     "30%",
+     "Slow"
+    ],
+    [
+     "Duration",
+     "3s",
+     "Slow"
+    ]
+   ]
+  },
+  "level7": {
+   "name": "Off the Page",
+   "rows": [
+    [
+     "Minimum Cooldown",
+     "54s"
+    ],
+    [
+     "Maximum Cooldown",
+     "66s"
+    ],
+    [
+     "Inherited ATK",
+     "100%",
+     "Tatari Copy"
+    ],
+    [
+     "Inherited DEF",
+     "100%",
+     "Tatari Copy"
+    ],
+    [
+     "Inherited HP",
+     "100%",
+     "Tatari Copy"
+    ],
+    [
+     "Initial HP Loss",
+     "0.4% HP",
+     "Tatari Copy"
+    ],
+    [
+     "Initial HP Lost Increase",
+     "1% HP Per Sketch",
+     "Tatari Copy"
+    ],
+    [
+     "HP Loss Interval",
+     "1s",
+     "Tatari Copy"
+    ],
+    [
+     "HP Lost Increase Each Time",
+     "0.2% HP",
+     "Tatari Copy"
+    ],
+    [
+     "Max Duration",
+     "40s",
+     "Tatari Copy"
+    ]
+   ]
+  }
+ },
+ "Molludy": {
+  "level3": {
+   "name": "Rising Tides",
+   "rows": [
+    [
+     "Damage Factor",
+     "260%"
+    ],
+    [
+     "Trigger Chance",
+     "50%"
+    ],
+    [
+     "Boost Factor",
+     "20%",
+     "Applause: ATK Boost"
+    ],
+    [
+     "Duration",
+     "5s",
+     "Applause: ATK Boost"
+    ]
+   ]
+  },
+  "level5": {
+   "name": "Guest Performance",
+   "rows": [
+    [
+     "Min Trigger Interval",
+     "16s"
+    ],
+    [
+     "Max Trigger Interval",
+     "20s"
+    ],
+    [
+     "Duration",
+     "8s",
+     "Guest Star"
+    ],
+    [
+     "Inherited ATK",
+     "120%",
+     "Guest Star"
+    ],
+    [
+     "Inherited DEF",
+     "80%",
+     "Guest Star"
+    ],
+    [
+     "Inherited HP",
+     "100%",
+     "Guest Star"
+    ]
+   ]
+  },
+  "level7": {
+   "name": "Foamy Finale",
+   "rows": [
+    [
+     "Damage Factor",
+     "450%"
+    ],
+    [
+     "Minimum Cooldown",
+     "16s"
+    ],
+    [
+     "Maximum Cooldown",
+     "22s"
+    ],
+    [
+     "Bubble Duration",
+     "10s"
+    ],
+    [
+     "Amount Reduced",
+     "30%",
+     "Slow"
+    ],
+    [
+     "Duration",
+     "3s",
+     "Slow"
+    ],
+    [
+     "Duration",
+     "4s",
+     "Invincibility"
+    ]
+   ]
+  }
  }
 }
